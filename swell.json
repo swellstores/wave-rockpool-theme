@@ -1,0 +1,24 @@
+{
+  "id": "rockpool",
+  "name": "Rockpool",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "A bright, playful theme for toy shops and baby and kids brands",
+  "full_description": "A bright, playful theme for toy shops, baby and kids brands and gift stores: shop by age, round category tiles, a gift finder, gift wrap, gift sets, and safety and specs on every product.",
+  "preview_src": "assets/preview.png",
+  "preview_mobile_src": "assets/preview-mobile.png",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": ["kids"],
+      "styles": ["playful", "warm"],
+      "features": ["gift_message", "bundles", "quick_add", "filters", "journal"],
+      "catalog_sizes": ["some", "lots"],
+      "best_for": "Toy shops, baby and kids brands, and gift stores",
+      "demo_url": "https://wobbly-wren-demo--etp6uoix.swell.store/__demo"
+    },
+    "apps": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "$format": 1,
+  "cards": {
+    "$label": "Product cards",
+    "$notes": {
+      "add_named": "Add to cart button's full name on a product card (screen readers); {name} is the product",
+      "choose_named": "Choose options link's full name on a product card (screen readers); {name} is the product",
+      "sale_percent": "Sale badge with the discount; {percent} is filled in",
+      "gift_set": "Badge on a gift set (a bundle product)",
+      "age": "Word before a product's age on its card (screen readers)",
+      "shop_by_age": "Name of the age chips above a product list (screen readers)",
+      "all_ages": "First age chip above a product list: every age"
+    },
+    "add_named": "Add {name} to cart",
+    "choose_named": "Choose options for {name}",
+    "sale_percent": "−{percent}%",
+    "gift_set": "Gift set",
+    "age": "Age",
+    "shop_by_age": "Shop by age",
+    "all_ages": "All ages"
+  },
+  "showcase": {
+    "$label": "Product page extras",
+    "$notes": {
+      "gift_ready": "Line under the add to cart button when the product has a gift wrap or gift option",
+      "set_count": "Link under the add to cart button on a gift set, to its contents ({count} is filled in)"
+    },
+    "gift_ready": "Gift wrap available",
+    "set_count": { "one": "{count} item in this set", "other": "{count} items in this set" }
+  },
+  "set": {
+    "$label": "Gift set contents",
+    "$notes": {
+      "count": "How many items a gift set holds, beside its contents' heading ({count} is filled in)",
+      "quantity": "An item's quantity in a gift set (screen readers; {count} is filled in)"
+    },
+    "count": { "one": "{count} item", "other": "{count} items" },
+    "quantity": "Quantity {count}"
+  },
+  "gifting": {
+    "$label": "Gift wrap",
+    "$notes": {
+      "add_wrap": "Button that adds the gift wrap product in the cart",
+      "wrap_added": "Line in the cart once the gift wrap is in it ({name} is the gift wrap product)"
+    },
+    "add_wrap": "Add gift wrap",
+    "wrap_added": "{name} is in your cart"
+  },
+  "safety": {
+    "$label": "Safety and specs",
+    "$notes": {
+      "warning": "Word before a product's safety warning"
+    },
+    "warning": "Safety warning"
+  },
+  "promise": {
+    "$label": "Promise strip",
+    "$notes": {
+      "checkout": "Card title above the logos of the store's payment methods",
+      "returns": "Card title linking to the refund policy",
+      "returns_text": "Card text under the refund policy title",
+      "help": "Card title above the store's support email or phone",
+      "shipping": "Card title for where the store ships",
+      "ships_within": "Card text when the store ships to one country ({country} is filled in)",
+      "ships_to": "Card text when the store ships to several countries ({count} is filled in)"
+    },
+    "checkout": "Easy checkout",
+    "returns": "Returns & refunds",
+    "returns_text": "Read our refund policy",
+    "help": "Questions? Just ask",
+    "shipping": "Delivery",
+    "ships_within": "We deliver within {country}",
+    "ships_to": { "one": "We deliver to {count} country", "other": "We deliver to {count} countries" }
+  }
+}

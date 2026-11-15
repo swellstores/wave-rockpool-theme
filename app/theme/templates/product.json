@@ -1,0 +1,54 @@
+{
+  "title": "Product",
+  "sections": [
+    {
+      "id": "showcase",
+      "type": "product_showcase",
+      "props": {
+        "product": "current",
+        "facts": [
+          { "name": "Age", "icon": "sparkle" },
+          { "name": "Pieces", "icon": "box" },
+          { "name": "Players", "icon": "user" },
+          { "name": "Batteries", "icon": "check" }
+        ],
+        "purchase_default": "one_time",
+        "addons": { "from": "cross_sells", "limit": 2 },
+        "pairs": { "from": "up_sells", "limit": 3 },
+        "gift_note": "show",
+        "points": [],
+        "details": [],
+        "gallery": "crayon"
+      }
+    },
+    {
+      "id": "gift-set",
+      "type": "bundle_contents",
+      "props": {
+        "heading": "What's in the set",
+        "product": "current",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "safety",
+      "type": "safety_specs",
+      "props": {
+        "heading": "Safety & specs",
+        "product": "current",
+        "warning_names": "warning, caution, hazard, choking",
+        "tone": "sand"
+      }
+    },
+    {
+      "id": "related",
+      "type": "product_shelf",
+      "props": {
+        "heading": "More to play with",
+        "products": { "from": "related", "limit": 8 },
+        "layout": "row",
+        "columns": "4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2463 @@
+{
+  "format": 1,
+  "theme": "theme-kids",
+  "store": {
+    "name": "Wobbly Wren",
+    "tagline": "Joyful toys for every age and stage",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "hello@wobblywren.example",
+    "phone": "+1 (802) 555-0148",
+    "address": {
+      "address1": "27 Larkspur Lane",
+      "city": "Burlington",
+      "state": "VT",
+      "zip": "05401",
+      "country": "US"
+    },
+    "ship_to": [
+      "US",
+      "CA"
+    ],
+    "voice": "Warm, playful and plain-spoken, like a favourite nursery teacher who also knows her way around a workshop. Short sentences, concrete detail (what it is made of, how to play with it, what age it suits), gentle humour, never cutesy baby talk. Safety facts stated simply and confidently. Speaks to parents and gift-givers as busy, thoughtful people.",
+    "policies": {
+      "refund": "<p>We want every toy to be a happy one. If something isn't right, return it unused and in its original packaging within 30 days of delivery for a full refund to your original payment method.</p><p>Returns within the US are free: email hello@wobblywren.example with your order number and we'll send a prepaid label. Personalised items (name puzzles and embroidered comforters) can't be returned unless they arrive damaged or with a mistake we made, in which case we'll remake them straight away.</p><p>Refunds are issued within 5 business days of the return reaching our Burlington workshop.</p>",
+      "shipping": "<p>We pack every order by hand in our Burlington, Vermont workshop and ship within 1–2 business days (personalised items within 5).</p><ul><li>United States: free standard shipping on orders over $60; $6.95 below that. Usually 3–5 business days.</li><li>Expedited (US): $14.95, 1–2 business days.</li><li>Canada: $14.95 flat rate, 5–8 business days; duties are included.</li></ul><p>Pre-order items ship together with the rest of your order when they arrive, unless you ask us to send the in-stock items first.</p>",
+      "privacy": "<p>Wobbly Wren collects only what we need to fulfil your order and keep in touch if you ask us to: your name, email, shipping address and order details. Payments are processed by our payment provider; we never see or store your card number.</p><p>We never sell or rent your information. If you join our newsletter you can unsubscribe at any time with one click. To see, correct or delete the information we hold about you, email hello@wobblywren.example.</p>",
+      "terms": "<p>These terms apply to purchases from wobblywren.example. Prices are in US dollars and include all applicable discounts; taxes are calculated at checkout. We do our best to show colours accurately, but wood grain and hand-knitted items vary a little from piece to piece, which is part of their charm.</p><p>Age guidance and safety warnings are given for every toy; please read them before play and supervise young children. Subscriptions renew automatically until paused or cancelled from your account.</p>"
+    }
+  },
+  "art_direction": "Bright, gentle, real-photo product photography for a thoughtful modern children's toy and gift shop. Soft natural window light from the left, diffuse and warm, with short soft shadows; never harsh flash. Palette: warm cream and off-white, with seamless paper backdrops in five soft pastels (butter yellow, powder blue, peach, mint and lilac); toy colours drawn from cobalt blue, sunflower yellow, poppy red, leaf green and natural wood (beech, maple, birch), with organic cotton and knit textures. Clean, uncluttered compositions with generous negative space; the product centred, fully in frame and in sharp focus, shot at a slight three-quarter angle with a 50 mm lens, or as an overhead flat-lay for sets. Lifestyle shots: a sunny, tidy playroom or nursery with a light oak floor, white walls and a cream rug; when a child appears, show only small hands or a child seen from behind, never a face. Mood: joyful, calm, safe and premium, like a carefully curated toy shop. Avoid: any text, letters, numbers, logos, brand marks, labels or printed packaging (packaging and books are blank or carry abstract shapes only); faces of children or adults; neon or garish colours; glossy plastic looks; clutter; screens; watermarks; heavy filters or vignettes.",
+  "attributes": [
+    {
+      "id": "age",
+      "name": "Age",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "0–6 months",
+        "6–12 months",
+        "1–2 years",
+        "3–5 years",
+        "6–8 years",
+        "9+ years"
+      ]
+    },
+    {
+      "id": "pieces",
+      "name": "Pieces",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "players",
+      "name": "Players",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "batteries",
+      "name": "Batteries",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Not needed",
+        "3 × AAA, not included"
+      ]
+    },
+    {
+      "id": "material",
+      "name": "Material",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "safety",
+      "name": "Safety",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "dimensions",
+      "name": "Dimensions",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "care",
+      "name": "Care",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "warning",
+      "name": "Warning",
+      "type": "textarea",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "skills",
+      "name": "Skills",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Fine motor",
+        "Gross motor",
+        "Problem solving",
+        "Imagination",
+        "Creativity",
+        "Early maths",
+        "Language",
+        "STEM",
+        "Sensory"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "slug": "baby-toddler",
+      "name": "Baby & toddler",
+      "description": "Soft, chunky and safe for curious mouths: rattles, comforters, stackers and first walkers for the first two years.",
+      "parent": null,
+      "image": {
+        "prompt": "A calm, sunlit nursery floor scene: a knitted peach fox rattle, an oatmeal plush bunny, pastel silicone teething rings and a small wooden roly-poly bird arranged on a cream wool rug, soft morning light, no people. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "A knitted fox rattle, a plush bunny, teething rings and a roly-poly bird on a cream rug",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "wooden-toys",
+      "name": "Wooden toys",
+      "description": "Heirloom toys in solid beech, maple and birch, finished with water-based paints and made to be handed down.",
+      "parent": null,
+      "image": {
+        "prompt": "A curated still life of wooden toys on a light oak floor: a rainbow stacking tower, a cobalt wooden train on a short track, pastel building blocks and a roly-poly bird, warm side light, no people. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "A rainbow stacking tower, a blue wooden train, building blocks and a roly-poly bird on an oak floor",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "puzzles-games",
+      "name": "Puzzles & games",
+      "description": "Floor puzzles, memory games and marble runs that grow problem solvers, from first jigsaws to family game night.",
+      "parent": null,
+      "image": {
+        "prompt": "A wooden marble run, a partly built floor puzzle with an underwater scene and scattered memory cards on a light wooden table by a window, soft afternoon light, no people, no text. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "A wooden marble run, a half-built ocean floor puzzle and memory cards on a table by the window",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "arts-crafts",
+      "name": "Arts & crafts",
+      "description": "Beeswax crayons, sticker scenes and a monthly craft club for little makers who like to get their hands busy.",
+      "parent": null,
+      "image": {
+        "prompt": "A tidy craft table seen from above: chunky beeswax crayons, colourful drawings on cream paper, felt shapes, pastel yarn and a small wooden loom, soft daylight, no people, no text. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "Beeswax crayons, drawings, felt shapes, yarn and a little wooden loom on the craft table",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "plush-friends",
+      "name": "Plush friends",
+      "description": "Organic cotton cuddlers and a glowing whale for bedtime, stitched without buttons or beads.",
+      "parent": null,
+      "image": {
+        "prompt": "Plush toys on a white cotton bed in a softly lit nursery: an oatmeal bunny with long ears, a knitted fox and a powder-blue silicone whale night light glowing gently, dusk light, no people. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "A plush bunny, a knitted fox and a softly glowing whale night light on a white cotton bed",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "outdoor-play",
+      "name": "Outdoor play",
+      "description": "Balance bikes, kites and bug-hunting kits for muddy knees and fresh air.",
+      "parent": null,
+      "image": {
+        "prompt": "A sunny garden lawn with a sage green balance bike lying on the grass, a colourful kite resting nearby and a bug explorer jar on a tree stump, soft bokeh of flowers, no people. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "A green balance bike on the lawn, a kite in the grass and a bug jar on a tree stump",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "gift-sets",
+      "name": "Gift sets",
+      "description": "Our favourite toys boxed together and ready to give, each costing less than buying the pieces on their own.",
+      "parent": null,
+      "image": {
+        "prompt": "Three gift boxes wrapped in kraft paper with sky-blue, sunflower and poppy cotton ribbons, one open to show tissue paper and wooden toys inside, on a cream backdrop with soft window light, no text. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "Three gift boxes tied with cotton ribbon, one open to show wooden toys in tissue paper",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "gift-guide",
+      "name": "Gift guide",
+      "description": "Presents sorted by occasion and budget, so finding the right one takes a minute, not an afternoon.",
+      "parent": null,
+      "image": {
+        "prompt": "A cheerful flat-lay of wrapped presents in kraft paper with pastel ribbons, a few loose wooden toys and dried flowers around them, on a butter-yellow backdrop, overhead, no text. Composition centred, so a square or circular crop keeps the toys.",
+        "alt": "Wrapped presents with pastel ribbons, a few wooden toys and dried flowers on butter yellow",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "new-baby",
+      "name": "New baby",
+      "description": "Gentle first gifts for the newest arrivals.",
+      "parent": "gift-guide",
+      "image": null
+    },
+    {
+      "slug": "birthdays",
+      "name": "Birthdays",
+      "description": "Presents that make a birthday, from first birthdays to big-kid parties.",
+      "parent": "gift-guide",
+      "image": null
+    },
+    {
+      "slug": "stocking-fillers",
+      "name": "Stocking fillers",
+      "description": "Small joys that fit in a stocking or a party bag.",
+      "parent": "gift-guide",
+      "image": null
+    },
+    {
+      "slug": "under-25",
+      "name": "Under $25",
+      "description": "Lovely gifts that cost less than $25.",
+      "parent": "gift-guide",
+      "image": null
+    },
+    {
+      "slug": "under-50",
+      "name": "Under $50",
+      "description": "Thoughtful gifts from $25 to $50.",
+      "parent": "gift-guide",
+      "image": null
+    },
+    {
+      "slug": "treats-over-50",
+      "name": "Treats over $50",
+      "description": "Showstoppers for the big days.",
+      "parent": "gift-guide",
+      "image": null
+    }
+  ],
+  "products": [
+    {
+      "slug": "rainbow-stacking-tower",
+      "name": "Rainbow Stacking Tower",
+      "description_html": "<h3>Why we love it</h3><p>Seven chunky rings in sunny, sky and poppy shades, sized for small hands and smooth enough to chew. Stack them in order, tumble them down, roll them across the floor: the first puzzle most little ones solve on their own.</p><h3>How to play</h3><ul><li>Start with the two biggest rings, then add one at a time.</li><li>Hide a ring under a cup and play find-it.</li><li>Line them up from big to small for early size sorting.</li></ul><h3>Good to know</h3><p>Solid FSC beech, finished with water-based paints and a beeswax polish. Wipe clean with a damp cloth.</p>",
+      "price": 34,
+      "sale_price": null,
+      "categories": [
+        "wooden-toys",
+        "baby-toddler",
+        "under-50",
+        "birthdays"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "age": "1–2 years",
+        "pieces": "7",
+        "batteries": "Not needed",
+        "material": "FSC beech wood, water-based paints, beeswax finish",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "18 × 18 × 24 cm",
+        "care": "Wipe clean with a damp cloth",
+        "skills": [
+          "Fine motor",
+          "Problem solving",
+          "Early maths"
+        ]
+      },
+      "options": [
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Add gift wrap and a handwritten card",
+              "price": 4,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 42,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "tumble-blocks",
+        "wobbly-wren-roly-poly"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "The Rainbow Stacking Tower: seven chunky wooden rings in sunflower yellow, sky blue, poppy red, leaf green, cobalt, peach and lilac, stacked on a natural beech peg, shot at a slight angle on a butter-yellow seamless paper backdrop, soft window light from the left.",
+          "alt": "Wooden rainbow stacking tower with seven coloured rings",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Overhead view of the same wooden stacking rings scattered playfully on a cream wool rug beside the bare beech peg, a toddler's small hand reaching in from the edge of the frame, no face visible.",
+          "alt": "Stacking rings scattered on a rug with a small hand reaching in",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "wobbly-wren-roly-poly",
+      "name": "Wobbly Wren Roly-Poly",
+      "description_html": "<h3>Why we love it</h3><p>Our namesake: a round little maple bird with a weighted base, so however hard it's nudged it wobbles, sways and pops right back up. Babies love the gentle chime inside; toddlers love trying (and failing) to knock it over.</p><h3>How to play</h3><ul><li>Tap it and count the wobbles together.</li><li>Roll a ball at it like the smallest bowling pin.</li><li>Sit it beside the bath for a dry-land audience.</li></ul><h3>Good to know</h3><p>Turned from solid maple and finished with beeswax. Three colours, each painted with water-based, toy-safe paints.</p>",
+      "price": 22,
+      "sale_price": null,
+      "categories": [
+        "wooden-toys",
+        "baby-toddler",
+        "under-25",
+        "new-baby",
+        "stocking-fillers"
+      ],
+      "tags": [
+        "new",
+        "bestseller"
+      ],
+      "attributes": {
+        "age": "6–12 months",
+        "material": "Maple wood, beeswax finish",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "9 × 9 × 10 cm",
+        "care": "Wipe clean with a damp cloth",
+        "skills": [
+          "Gross motor",
+          "Sensory"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Sunflower",
+              "price": 0,
+              "color": "#f2b33d"
+            },
+            {
+              "name": "Sky",
+              "price": 0,
+              "color": "#8fb3f0"
+            },
+            {
+              "name": "Poppy",
+              "price": 0,
+              "color": "#e8735a"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 60,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "rainbow-stacking-tower"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A round wooden roly-poly toy shaped like a small plump bird, sunflower yellow body with a natural maple base and a tiny painted beak, standing upright on a powder-blue seamless paper backdrop, soft window light, gentle shadow.",
+          "alt": "Yellow wooden roly-poly bird toy",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Three round wooden roly-poly birds in sunflower yellow, sky blue and poppy red lined up on a light wooden floor, one mid-wobble and tilted, warm morning light, shallow depth of field.",
+          "alt": "Three roly-poly birds in yellow, blue and red",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "teething-ring-trio",
+      "name": "Teething Ring Trio",
+      "description_html": "<h3>Why we love it</h3><p>Three soft, bendy rings with ridges, dots and petals for sore gums to work on. Easy for tiny fingers to grip, and light enough to clip to a pram.</p><h3>Good to know</h3><ul><li>Food-grade silicone, free from BPA, PVC and phthalates.</li><li>Chill in the fridge (never the freezer) for extra soothing.</li><li>Dishwasher safe on the top rack.</li></ul>",
+      "price": 18,
+      "sale_price": 14,
+      "categories": [
+        "baby-toddler",
+        "under-25",
+        "new-baby",
+        "stocking-fillers"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "0–6 months",
+        "pieces": "3",
+        "material": "Food-grade silicone",
+        "safety": "Tested to EN 71; free from BPA, PVC and phthalates",
+        "care": "Wash in warm soapy water or on the top rack of a dishwasher",
+        "skills": [
+          "Sensory",
+          "Fine motor"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 80,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "new-baby-gift-box"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Three soft silicone teething rings in peach, mint and lilac, one ribbed, one dotted and one shaped like a flower, arranged in a loose overlapping cluster on a peach seamless paper backdrop, soft diffuse light.",
+          "alt": "Three silicone teething rings in peach, mint and lilac",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "bunny-comforter",
+      "name": "Organic Cotton Bunny Comforter",
+      "description_html": "<h3>Why we love it</h3><p>A square of the softest organic muslin with a floppy-eared bunny head in the middle: easy to hold, easy to find in the dark, and easy to wash after a long day of being loved.</p><h3>Make it theirs</h3><p>Add an embroidered name (up to 10 letters) at no extra cost and we'll stitch it in sky-blue thread on the corner.</p><h3>Good to know</h3><p>GOTS-certified organic cotton outer with a recycled polyester head. Machine wash cold and line dry.</p>",
+      "price": 28,
+      "sale_price": null,
+      "categories": [
+        "baby-toddler",
+        "plush-friends",
+        "under-50",
+        "new-baby"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "0–6 months",
+        "material": "GOTS organic cotton, recycled polyester filling",
+        "safety": "Tested to EN 71; OEKO-TEX Standard 100 fabrics",
+        "dimensions": "30 × 30 cm",
+        "care": "Machine wash cold, line dry",
+        "skills": [
+          "Sensory"
+        ]
+      },
+      "options": [
+        {
+          "name": "Embroidered name (up to 10 letters)",
+          "variant": false,
+          "required": false,
+          "input_type": "text",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 36,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "new-baby-gift-box"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A baby comforter blanket in oatmeal organic cotton muslin with a soft plush bunny head with long floppy ears at its centre, laid flat and slightly folded on a mint seamless paper backdrop, soft window light.",
+          "alt": "Organic cotton comforter with a plush bunny head",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "push-walker",
+      "name": "Wooden Push-Along Walker",
+      "description_html": "<h3>Why we love it</h3><p>Sturdy enough to lean on for those first wobbly steps, with a front panel of spinners, sliding beads and a little mirror for the moments in between. The wheels have a gentle brake, so it never races away.</p><h3>Back soon</h3><p>Our next batch arrives in early December. Pre-order now and we'll ship it the day it lands.</p><h3>Good to know</h3><p>Birch plywood and solid beech, rubber-rimmed wheels that are kind to floors. Arrives flat with a screwdriver and simple picture instructions.</p>",
+      "price": 89,
+      "sale_price": null,
+      "categories": [
+        "baby-toddler",
+        "wooden-toys",
+        "treats-over-50"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "1–2 years",
+        "material": "Birch plywood, beech, rubber-rimmed wheels",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "40 × 34 × 47 cm",
+        "warning": "Adult supervision required. Use on flat floors only, away from stairs.",
+        "skills": [
+          "Gross motor",
+          "Fine motor"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "preorder"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "tumble-blocks"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A wooden baby push walker with a natural birch frame, a curved handle and a front activity panel of colourful wooden beads and spinners in cobalt, sunflower and poppy, on a powder-blue seamless paper backdrop, shot at a three-quarter angle, soft light.",
+          "alt": "Wooden push-along walker with an activity panel",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "The wooden push walker standing in a sunny, tidy playroom on a light oak floor, white walls and a cream rug, morning light through a window, no people.",
+          "alt": "Push walker in a sunny playroom",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "tumble-blocks",
+      "name": "Tumble Blocks (24 pieces)",
+      "description_html": "<h3>Why we love it</h3><p>Twenty-four solid blocks in cubes, arches, half-moons and pillars: enough for a castle, a bridge or a very tall wobbly tower. Half are left natural so the colours really sing.</p><h3>How to play</h3><ul><li>Build the tallest tower you can, then knock it down together.</li><li>Make a road and drive a car through the arch.</li><li>Sort by shape or colour into the cotton bag.</li></ul><h3>In the box</h3><p>24 beech blocks and a drawstring cotton storage bag.</p>",
+      "price": 42,
+      "sale_price": null,
+      "categories": [
+        "wooden-toys",
+        "under-50",
+        "birthdays"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "1–2 years",
+        "pieces": "24",
+        "batteries": "Not needed",
+        "material": "Solid beech, water-based paints",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "Largest block 10 × 5 × 5 cm",
+        "care": "Wipe clean with a damp cloth",
+        "skills": [
+          "Imagination",
+          "Problem solving",
+          "Fine motor"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 28,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "rainbow-stacking-tower"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A set of solid wooden building blocks in natural beech and soft pastel colours (butter yellow, sky blue, peach, mint, lilac): cubes, arches, half-moons and pillars stacked into a small castle, on a lilac seamless paper backdrop, soft window light.",
+          "alt": "Wooden building blocks stacked into a small castle",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Overhead flat-lay of twenty-four wooden blocks neatly sorted by shape in a grid on a cream background, a natural cotton drawstring bag beside them.",
+          "alt": "Twenty-four wooden blocks sorted by shape",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "wooden-train-engine",
+      "name": "Wooden Train Engine & Carriages",
+      "description_html": "<h3>Why we love it</h3><p>A cheerful cobalt engine and two carriages joined with strong magnets, so little drivers can couple and uncouple without help. It runs on all standard wooden track.</p><h3>In the box</h3><ul><li>1 engine and 2 carriages</li><li>Magnetic couplings at both ends</li></ul>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "wooden-toys",
+        "under-25"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "3",
+        "batteries": "Not needed",
+        "material": "Beech wood, magnets, water-based paints",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Imagination",
+          "Fine motor"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "little-engineer-train-set"
+      ],
+      "cross_sells": [
+        {
+          "product": "track-expansion-pack",
+          "discount_percent": null
+        },
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A wooden toy train set: a cobalt blue engine and two carriages in sunflower yellow and poppy red with natural wooden wheels, coupled in a gentle curve on a butter-yellow seamless paper backdrop, soft light, low camera angle.",
+          "alt": "Wooden train engine with two carriages",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "track-expansion-pack",
+      "name": "Track Expansion Pack (20 pieces)",
+      "description_html": "<h3>Why we love it</h3><p>Straights, curves, a crossing and two gentle ramps to turn a simple loop into a whole railway. Fits all standard wooden track and trains.</p><h3>In the box</h3><p>20 pieces of beech track with sanded, splinter-free edges.</p>",
+      "price": 29,
+      "sale_price": null,
+      "categories": [
+        "wooden-toys",
+        "under-50"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "20",
+        "material": "Beech wood",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "skills": [
+          "Problem solving",
+          "Imagination"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 34,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "little-engineer-train-set"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Pieces of natural wooden toy train track (straights, curves, a crossing and a small ramp) laid out in a neat figure-of-eight on a mint seamless paper backdrop, overhead view, soft even light.",
+          "alt": "Wooden train track laid out in a figure-of-eight",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "ocean-floor-puzzle",
+      "name": "Ocean Floor Puzzle (48 pieces)",
+      "description_html": "<h3>Why we love it</h3><p>A big, bright puzzle of the sea floor: an octopus waving hello, a sleepy turtle, a crab parade and plenty of little fish to spot once it's done. Thick pieces survive many, many rebuilds.</p><h3>How to play</h3><ul><li>Find the four corners first, then the edges.</li><li>Count the fish when it's finished.</li><li>Make up a story about where the turtle is going.</li></ul><h3>Good to know</h3><p>48 thick recycled-board pieces; finished puzzle 60 × 40 cm. Comes in a sturdy storage box.</p>",
+      "price": 22,
+      "sale_price": null,
+      "categories": [
+        "puzzles-games",
+        "under-25",
+        "birthdays"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "48",
+        "batteries": "Not needed",
+        "material": "Recycled board, soy-based inks",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "Finished puzzle 60 × 40 cm",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Problem solving",
+          "Language"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 52,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "memory-match-garden"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A partly completed children's jigsaw floor puzzle with an illustrated underwater scene of a friendly octopus, turtle, crabs and fish in soft blues, peach and mint, several thick loose pieces nearby, on a cream rug, overhead view, no text.",
+          "alt": "Partly built ocean floor puzzle with loose pieces",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Close-up of a few thick jigsaw puzzle pieces showing a smiling cartoon turtle and small fish, shallow depth of field, soft window light.",
+          "alt": "Close-up of puzzle pieces with a turtle",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "memory-match-garden",
+      "name": "Memory Match: Garden Friends",
+      "description_html": "<h3>Why we love it</h3><p>Thirty-six chunky cards of bees, snails, ladybirds and hedgehogs to turn over and pair up. Short enough for a quick game before bed, and the youngest player wins more often than you'd think.</p><h3>How to play</h3><p>Lay the cards face down, take turns flipping two, keep any pair you find. Most pairs wins.</p><h3>In the box</h3><p>36 cards (18 pairs) in a cotton pouch.</p>",
+      "price": 18,
+      "sale_price": 14,
+      "categories": [
+        "puzzles-games",
+        "under-25",
+        "stocking-fillers"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "36",
+        "players": "1–4",
+        "material": "Recycled board",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Problem solving",
+          "Language"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 45,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A children's memory matching card game: thick square cards with illustrated garden animals (bee, snail, ladybird, hedgehog) in soft pastel colours, some face up in pairs, others face down showing a plain sky-blue back, on a sky-blue seamless backdrop, overhead, no text.",
+          "alt": "Memory match cards with garden animals",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "marble-run-explorer",
+      "name": "Marble Run Explorer",
+      "description_html": "<h3>Why we love it</h3><p>Sixty-two wooden pieces that click together into towers, spirals, drops and a bell at the bottom. Every build is different, and the clatter of a marble finding its way down never gets old.</p><h3>How to play</h3><ul><li>Start with the picture builds, then invent your own.</li><li>Race two marbles down two paths.</li><li>Time a run, then try to make it longer.</li></ul><h3>In the box</h3><p>62 beech pieces, 10 glass marbles and an idea booklet of picture-only builds.</p>",
+      "price": 64,
+      "sale_price": null,
+      "categories": [
+        "puzzles-games",
+        "treats-over-50",
+        "birthdays"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "age": "6–8 years",
+        "pieces": "62",
+        "batteries": "Not needed",
+        "material": "Beech wood, glass marbles",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "Up to 52 cm tall built",
+        "warning": "Choking hazard: contains marbles and small parts. Not for children under 3 years.",
+        "skills": [
+          "STEM",
+          "Problem solving",
+          "Creativity"
+        ]
+      },
+      "options": [
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Add gift wrap and a handwritten card",
+              "price": 4,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 18,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "bug-explorer-kit"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A tall wooden marble run construction toy with natural beech towers, spiral chutes and coloured ramps in cobalt, sunflower and poppy, glass marbles mid-run, on a peach seamless paper backdrop, soft window light, three-quarter view.",
+          "alt": "Wooden marble run with marbles rolling",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A child's small hand placing a glass marble at the top of a wooden marble run on a light wooden table, the child out of frame, warm afternoon light, shallow depth of field.",
+          "alt": "A small hand dropping a marble into the run",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "name-puzzle",
+      "name": "Personalised Name Puzzle",
+      "description_html": "<h3>Why we love it</h3><p>Their name in chunky wooden letters, each a different colour, sitting in a smooth tray. A first puzzle, a first word and a keepsake for the bedroom shelf, all in one.</p><h3>Make it theirs</h3><p>Enter a name of up to 8 letters. Each puzzle is cut to order in our workshop and ships within 5 business days.</p><h3>Good to know</h3><p>Birch plywood tray with 2 cm deep letters, painted with water-based paints.</p>",
+      "price": 45,
+      "sale_price": null,
+      "categories": [
+        "puzzles-games",
+        "baby-toddler",
+        "under-50",
+        "birthdays",
+        "new-baby"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "1–2 years",
+        "pieces": "Up to 8 letters",
+        "material": "Birch plywood, water-based paints",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "Up to 40 × 9 cm",
+        "skills": [
+          "Language",
+          "Fine motor"
+        ]
+      },
+      "options": [
+        {
+          "name": "Name (up to 8 letters)",
+          "variant": false,
+          "required": true,
+          "input_type": "text",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 99,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A long natural birch wooden puzzle tray holding a row of chunky, rounded wooden puzzle pieces in pastel colours (simple abstract shapes, no letters or symbols), one piece lifted out beside the tray, on a lilac seamless paper backdrop, soft light.",
+          "alt": "Wooden name puzzle with chunky letter pieces",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "gift-wrap-card",
+      "name": "Gift Wrap & Handwritten Card",
+      "description_html": "<p>We'll wrap your order in recycled kraft paper with a cotton ribbon and write your message by hand on a card. Add one per gift.</p>",
+      "price": 4,
+      "sale_price": null,
+      "categories": [],
+      "tags": [],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Gift message",
+          "variant": false,
+          "required": false,
+          "input_type": "textarea",
+          "values": []
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": 0,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A small present wrapped in plain recycled kraft paper with a sky-blue cotton ribbon tied in a bow and a blank cream gift tag, on a powder-blue seamless backdrop, soft window light, no writing.",
+          "alt": "Present wrapped in kraft paper with a blue ribbon",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "aaa-batteries",
+      "name": "AAA Batteries (pack of 4)",
+      "description_html": "<p>Long-life alkaline AAA batteries, enough for the Sleepy Whale Night Light with one to spare.</p>",
+      "price": 5,
+      "sale_price": null,
+      "categories": [],
+      "tags": [],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 300,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Four plain AAA batteries with blank silver and cobalt casings standing in a neat row on a mint seamless backdrop, soft light, no text or markings.",
+          "alt": "Four AAA batteries in a row",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "beeswax-crayons",
+      "name": "Chunky Beeswax Crayons (12)",
+      "description_html": "<h3>Why we love it</h3><p>Twelve stubby crayons made from beeswax and plant pigments, shaped like little blocks so they don't roll off the table or snap in a tight fist. The colours go on smooth and bright, even on rainy-day brown paper.</p><h3>Good to know</h3><p>Natural beeswax and food-grade pigments; gently scented with honey. Peel-free, so nothing to unwrap.</p>",
+      "price": 14,
+      "sale_price": null,
+      "categories": [
+        "arts-crafts",
+        "under-25",
+        "stocking-fillers"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "12",
+        "material": "Beeswax, plant-based pigments",
+        "safety": "Tested to EN 71; non-toxic (ASTM D-4236)",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Creativity",
+          "Fine motor"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 120,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "rainy-day-art-box"
+      ],
+      "cross_sells": [
+        {
+          "product": "sticker-scene-book",
+          "discount_percent": null
+        },
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Twelve chunky block-shaped beeswax crayons in bright natural colours (red, orange, sunflower, green, sky, cobalt, lilac, brown) lined up in a row on a butter-yellow seamless backdrop beside a few colourful scribbles on cream paper, soft light, no text.",
+          "alt": "Twelve chunky beeswax crayons in a row",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "craft-club-box",
+      "name": "Craft Club Box",
+      "description_html": "<h3>Why we love it</h3><p>A new make-it box through the letterbox every month: paper lanterns, felt puppets, salt-dough fossils, a loom for a first weave. Everything is inside, down to the glue, with picture instructions a five-year-old can follow.</p><h3>How it works</h3><ul><li>Choose a delivery every month or every two months.</li><li>Each box holds one project and enough for a friend.</li><li>Pause, skip or cancel any time from your account.</li></ul><h3>Good to know</h3><p>Subscribe for $26 a box, or buy a single box for $29.</p>",
+      "price": 29,
+      "sale_price": null,
+      "categories": [
+        "arts-crafts",
+        "under-50",
+        "birthdays"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "age": "6–8 years",
+        "material": "Felt, paper, wood and yarn (varies by box)",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Creativity",
+          "Fine motor",
+          "Imagination"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 200,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Every month",
+          "interval": "monthly",
+          "interval_count": 1,
+          "price": 26,
+          "trial_days": 0
+        },
+        {
+          "name": "Every 2 months",
+          "interval": "monthly",
+          "interval_count": 2,
+          "price": 26,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "An open cardboard craft kit box with neatly arranged contents: coloured felt sheets, a small wooden loom, pastel yarn, paper lantern parts, pom-poms and a glue stick, on a mint seamless backdrop, overhead flat-lay, soft light, no text on the box.",
+          "alt": "Open craft kit box with felt, yarn and a small loom",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A finished felt hedgehog puppet and a pastel paper lantern on a light wooden craft table with scraps of felt and yarn around them, warm light, no people.",
+          "alt": "Finished felt puppet and paper lantern on a craft table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "sticker-scene-book",
+      "name": "Reusable Sticker Scene Book",
+      "description_html": "<h3>Why we love it</h3><p>Six fold-out scenes (a farm, a harbour, a moon base and more) and 120 vinyl stickers that peel off and stick again, endlessly. Small enough for a coat pocket, perfect for waiting rooms and party bags.</p><h3>Party bags</h3><p>Buying for a party? The price drops to $7.50 each from 6 books and $6.50 each from 12, applied in the cart.</p>",
+      "price": 9,
+      "sale_price": null,
+      "categories": [
+        "arts-crafts",
+        "under-25",
+        "stocking-fillers"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "6 scenes, 120 stickers",
+        "material": "Recycled card, vinyl stickers",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Imagination",
+          "Language"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 240,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [
+        {
+          "min": 6,
+          "price": 7.5
+        },
+        {
+          "min": 12,
+          "price": 6.5
+        }
+      ],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A small children's reusable sticker book open to a fold-out illustrated farm scene with pastel animals and trees, loose vinyl stickers beside it, on a peach seamless backdrop, overhead view, no text or letters.",
+          "alt": "Reusable sticker book open on a farm scene",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "snuggle-bunny",
+      "name": "Snuggle Bunny",
+      "description_html": "<h3>Why we love it</h3><p>Long ears, a stitched-on smile and the kind of squashiness that makes a bunny a best friend for years. Made from organic cotton plush that only gets softer in the wash.</p><h3>Good to know</h3><ul><li>Small is 25 cm tall; Large is 40 cm.</li><li>Embroidered eyes, no buttons or beads.</li><li>Machine wash cold in a laundry bag.</li></ul>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "plush-friends",
+        "baby-toddler",
+        "under-25",
+        "new-baby"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "age": "0–6 months",
+        "material": "Organic cotton plush, recycled polyester filling",
+        "safety": "Tested to EN 71; OEKO-TEX Standard 100 fabrics",
+        "dimensions": "Small 25 cm, Large 40 cm",
+        "care": "Machine wash cold in a laundry bag",
+        "skills": [
+          "Sensory",
+          "Imagination"
+        ]
+      },
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Small",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Large",
+              "price": 12,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Gift wrap",
+          "variant": false,
+          "required": false,
+          "input_type": "toggle",
+          "values": [
+            {
+              "name": "Add gift wrap and a handwritten card",
+              "price": 4,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 70,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "bunny-comforter"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A soft plush bunny toy in oatmeal organic cotton plush with long floppy ears, embroidered closed eyes and a small peach nose, sitting upright on a lilac seamless paper backdrop, soft window light.",
+          "alt": "Oatmeal plush bunny with long ears",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Two plush bunnies, one small and one large, sitting side by side on a white cotton bed in a calm, sunlit nursery, soft morning light, no people.",
+          "alt": "Small and large plush bunnies side by side",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "sleepy-whale-night-light",
+      "name": "Sleepy Whale Night Light",
+      "description_html": "<h3>Why we love it</h3><p>A squishy silicone whale that glows a warm amber when you tap its back and fades out on its own after 30 minutes. Soft enough to cuddle, cool to the touch, and bright enough for a midnight feed without waking anyone up.</p><h3>Good to know</h3><ul><li>Tap once for warm light, twice for a dimmer glow.</li><li>Runs on 3 AAA batteries (not included: add them below).</li><li>Wipe clean; the battery cover is screw-secured.</li></ul>",
+      "price": 38,
+      "sale_price": null,
+      "categories": [
+        "plush-friends",
+        "under-50",
+        "new-baby"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "age": "6–12 months",
+        "batteries": "3 × AAA, not included",
+        "material": "Food-grade silicone, LED",
+        "safety": "Tested to EN 71 and IEC 62115",
+        "dimensions": "15 × 9 × 9 cm",
+        "care": "Wipe clean with a damp cloth",
+        "skills": [
+          "Sensory"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 26,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "snuggle-bunny"
+      ],
+      "cross_sells": [
+        {
+          "product": "aaa-batteries",
+          "discount_percent": null
+        },
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A small squishy silicone night light shaped like a smiling sleeping whale, in powder blue, glowing a soft warm amber from inside, on a nightstand in a dim, cosy nursery at dusk, gentle shadows.",
+          "alt": "Glowing whale night light on a nightstand",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "knitted-fox-rattle",
+      "name": "Knitted Fox Rattle",
+      "description_html": "<h3>Why we love it</h3><p>A hand-knitted fox with a gentle rattle tucked inside, small enough for a newborn's grip and soft enough for a first cuddle. Every one is knitted by hand, so no two foxes are quite alike.</p><h3>Good to know</h3><p>Organic cotton yarn with a sealed, food-safe rattle insert. Hand wash only.</p>",
+      "price": 18,
+      "sale_price": null,
+      "categories": [
+        "plush-friends",
+        "baby-toddler",
+        "under-25",
+        "new-baby",
+        "stocking-fillers"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "0–6 months",
+        "material": "Organic cotton yarn",
+        "safety": "Tested to EN 71; OEKO-TEX Standard 100 fabrics",
+        "dimensions": "16 cm tall",
+        "care": "Hand wash cold, dry flat",
+        "skills": [
+          "Sensory",
+          "Fine motor"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 48,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "new-baby-gift-box"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A small hand-knitted baby rattle toy shaped like a sitting fox in peach and cream organic cotton yarn, visible knit texture, on a mint seamless paper backdrop, soft window light, gentle shadow.",
+          "alt": "Hand-knitted fox rattle in peach and cream",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "balance-bike",
+      "name": "First Balance Bike",
+      "description_html": "<h3>Why we love it</h3><p>A light, low frame and puncture-proof tyres for learning to balance before pedals ever come into it. Most riders are gliding within a week, and the seat grows with them for years.</p><h3>Good to know</h3><ul><li>Seat height adjusts from 30 to 40 cm.</li><li>Weighs just 3 kg, so little riders can lift it themselves.</li><li>Arrives 90% assembled; two bolts and you're away.</li></ul>",
+      "price": 149,
+      "sale_price": 129,
+      "categories": [
+        "outdoor-play",
+        "treats-over-50",
+        "birthdays"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "batteries": "Not needed",
+        "material": "Steel frame, air-free rubber tyres",
+        "safety": "Tested to EN 71 and ISO 8098",
+        "dimensions": "Seat height 30–40 cm; 3 kg",
+        "warning": "Always wear a helmet. Adult supervision required. Not for use on roads.",
+        "skills": [
+          "Gross motor"
+        ]
+      },
+      "options": [
+        {
+          "name": "Colour",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Sage",
+              "price": 0,
+              "color": "#9db99a"
+            },
+            {
+              "name": "Poppy",
+              "price": 0,
+              "color": "#e8735a"
+            },
+            {
+              "name": "Sky",
+              "price": 0,
+              "color": "#8fb3f0"
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 14,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "stunt-kite"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A minimal children's balance bike with no pedals, a sage green steel frame, cream seat, natural wood-look handlebar grips and chunky cream tyres, side view on a butter-yellow seamless backdrop, soft light.",
+          "alt": "Sage green balance bike, side view",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "The sage green balance bike leaning on a garden fence on a sunny lawn path with soft bokeh of flowers, a small child's helmet hanging from the handlebar, no people.",
+          "alt": "Balance bike leaning on a garden fence",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "bug-explorer-kit",
+      "name": "Bug Explorer Kit",
+      "description_html": "<h3>Why we love it</h3><p>A magnifying jar, a bug house with a mesh lid, tweezers, a pooter for the tiny ones and a field notebook with picture prompts. Everything a young naturalist needs to look closely and let them go again.</p><h3>Sold out</h3><p>This one flew off the shelves. We're restocking in the spring.</p>",
+      "price": 28,
+      "sale_price": null,
+      "categories": [
+        "outdoor-play",
+        "under-50"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "6–8 years",
+        "pieces": "6",
+        "material": "Wood, recycled plastic, mesh",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "warning": "Contains small parts. Adult supervision recommended for children under 8.",
+        "skills": [
+          "STEM",
+          "Language"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "marble-run-explorer"
+      ],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A children's nature explorer kit laid out on a wooden garden table: a magnifying jar with a mesh lid, a small wooden bug house, plastic tweezers, a magnifier and a plain kraft notebook, scattered leaves, soft natural daylight, no text.",
+          "alt": "Bug explorer kit on a garden table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "stunt-kite",
+      "name": "Dual-Line Stunt Kite",
+      "description_html": "<h3>Why we love it</h3><p>Two lines, two handles and a whole lot of loops: this sturdy ripstop kite turns a breezy afternoon into a lesson in steering. Light enough to launch alone, tough enough for the odd nosedive.</p><h3>Good to know</h3><ul><li>125 cm wingspan; flies in winds of 8–30 km/h.</li><li>Fibreglass spars and 25 m lines on two handles.</li><li>Packs into its own zip bag.</li></ul>",
+      "price": 34,
+      "sale_price": null,
+      "categories": [
+        "outdoor-play",
+        "under-50",
+        "birthdays"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "9+ years",
+        "material": "Ripstop nylon, fibreglass spars",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "dimensions": "125 cm wingspan",
+        "warning": "Fly only in open spaces, away from roads and power lines.",
+        "skills": [
+          "Gross motor",
+          "STEM"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 22,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A dual-line stunt kite with a delta shape in panels of cobalt, sunflower, poppy and white ripstop fabric, flying high against a clear pale blue sky with soft clouds, lines trailing down, no people.",
+          "alt": "Cobalt, yellow and red stunt kite in the sky",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "new-baby-gift-box",
+      "name": "New Baby Gift Box",
+      "description_html": "<h3>Why we love it</h3><p>Our favourite first-week gift, packed in a keepsake box with tissue and a handwritten card: a knitted fox rattle, an organic bunny comforter and a trio of teething rings for later.</p><h3>In the box</h3><ul><li>Knitted Fox Rattle</li><li>Organic Cotton Bunny Comforter</li><li>Teething Ring Trio</li></ul><h3>Good to know</h3><p>Gift-wrapped as standard. Add your message at checkout.</p>",
+      "price": 58,
+      "sale_price": null,
+      "categories": [
+        "gift-sets",
+        "treats-over-50",
+        "new-baby"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "0–6 months",
+        "pieces": "3 gifts",
+        "material": "Organic cotton, food-grade silicone",
+        "safety": "Tested to EN 71; OEKO-TEX Standard 100 fabrics",
+        "skills": [
+          "Sensory"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 16,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "knitted-fox-rattle",
+          "quantity": 1
+        },
+        {
+          "product": "bunny-comforter",
+          "quantity": 1
+        },
+        {
+          "product": "teething-ring-trio",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "An open keepsake gift box lined with cream tissue paper holding a knitted peach fox rattle, a folded oatmeal muslin comforter with a plush bunny head and three pastel silicone teething rings, a blank kraft gift card and a sky-blue ribbon, on a peach seamless backdrop, overhead, soft light, no text.",
+          "alt": "Open new baby gift box with rattle, comforter and teething rings",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A closed gift box wrapped in kraft paper with a sky-blue cotton ribbon and a sprig of dried flowers, on a light wooden surface in soft window light.",
+          "alt": "Kraft-wrapped gift box with a blue ribbon",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "little-engineer-train-set",
+      "name": "Little Engineer Train Set",
+      "description_html": "<h3>Why we love it</h3><p>Everything for a first railway in one box: our cobalt engine and carriages plus two track packs, enough for a big loop with a crossing, a ramp and a station stop.</p><h3>In the box</h3><ul><li>Wooden Train Engine & Carriages</li><li>Track Expansion Pack × 2 (40 pieces)</li></ul><h3>Good to know</h3><p>Fits all standard wooden track. Save on buying the pieces separately.</p>",
+      "price": 79,
+      "sale_price": 72,
+      "categories": [
+        "gift-sets",
+        "wooden-toys",
+        "treats-over-50",
+        "birthdays"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "43",
+        "batteries": "Not needed",
+        "material": "Beech wood, magnets",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Imagination",
+          "Problem solving"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 12,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "wooden-train-engine",
+          "quantity": 1
+        },
+        {
+          "product": "track-expansion-pack",
+          "quantity": 2
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A complete wooden toy railway laid out as a big loop with a crossing and a small ramp on a cream rug, a cobalt engine and yellow and red carriages on the track, overhead view, soft daylight, no text.",
+          "alt": "Wooden railway loop with the train on the track",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "rainy-day-art-box",
+      "name": "Rainy Day Art Box",
+      "description_html": "<h3>Why we love it</h3><p>A grey-afternoon rescue kit, boxed and ready to give: a set of chunky beeswax crayons and two reusable sticker scene books, for an afternoon of drawing, sticking and storytelling.</p><h3>In the box</h3><ul><li>Chunky Beeswax Crayons (12)</li><li>Reusable Sticker Scene Book × 2</li></ul><h3>Good to know</h3><p>Costs less than buying the three separately.</p>",
+      "price": 29,
+      "sale_price": null,
+      "categories": [
+        "gift-sets",
+        "arts-crafts",
+        "under-50",
+        "stocking-fillers"
+      ],
+      "tags": [],
+      "attributes": {
+        "age": "3–5 years",
+        "pieces": "3 gifts",
+        "material": "Beeswax, recycled card, vinyl stickers",
+        "safety": "Tested to EN 71 and ASTM F963",
+        "warning": "Choking hazard: small parts. Not for children under 3 years.",
+        "skills": [
+          "Creativity",
+          "Fine motor"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 20,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "beeswax-crayons",
+          "quantity": 1
+        },
+        {
+          "product": "sticker-scene-book",
+          "quantity": 2
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "gift-wrap-card",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "An art gift box seen from above: a row of chunky beeswax crayons and two small sticker scene books arranged in a kraft box with pastel tissue paper, on a butter-yellow seamless backdrop, soft light, no text.",
+          "alt": "Art gift box with crayons and two sticker books",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "Our story",
+      "template": null,
+      "content_html": "<p>Wobbly Wren began in 2019 at a kitchen table in Burlington, Vermont, when June Abernathy, a nursery teacher of twelve years, got tired of toys that broke by Tuesday and bored everyone by Thursday.</p><h3>What we look for</h3><ul><li>Toys that do one thing beautifully and leave room for imagination.</li><li>Natural materials: solid wood, organic cotton, beeswax and food-grade silicone.</li><li>Safety we can prove: every toy is tested to EN 71 and ASTM F963 before it reaches our shelves.</li><li>Things worth handing down.</li></ul><h3>How we work</h3><p>We test every toy in our own playroom (our panel of small, honest critics is never short of opinions), write age guidance we'd trust ourselves and pack every order by hand. Gifts go out in recycled kraft paper with a handwritten card.</p><p>Our name comes from our very first toy: a little maple bird that wobbles when you tap it and always, always gets back up.</p>"
+    },
+    {
+      "slug": "gift-guide",
+      "title": "Gift guide",
+      "template": "gift-guide",
+      "content_html": "<p>Stuck for a present? Start with how old they are, how much you'd like to spend or what you're celebrating, and we'll do the rest. Every gift can be wrapped in kraft paper with a handwritten card.</p>"
+    },
+    {
+      "slug": "safety",
+      "title": "Our safety promise",
+      "template": null,
+      "content_html": "<p>Little hands explore with their mouths, so safety comes first in everything we choose.</p><h3>Tested, every time</h3><p>Every toy we sell is tested to the European EN 71 and American ASTM F963 toy safety standards, and electrical toys to IEC 62115. Textiles carry OEKO-TEX Standard 100 certification.</p><h3>Honest age guidance</h3><p>Each toy shows the age we recommend and any warning that applies, such as small parts for under-3s, on its page and its packaging.</p><h3>Materials we trust</h3><p>Solid woods from responsibly managed forests, water-based paints, organic cotton, natural beeswax and food-grade silicone. No BPA, PVC or phthalates.</p><h3>Questions?</h3><p>Email hello@wobblywren.example and a real person from our team will answer within one business day.</p>"
+    },
+    {
+      "slug": "faq",
+      "title": "Questions & answers",
+      "template": null,
+      "content_html": "<h3>When will my order arrive?</h3><p>We ship within 1–2 business days from Vermont. US standard delivery takes 3–5 business days and is free over $60; Canada takes 5–8.</p><h3>Can you gift-wrap my order?</h3><p>Yes. Add Gift Wrap & Handwritten Card to your cart for each present and write your message. Many toys also offer gift wrap right on their page.</p><h3>How do I choose the right age?</h3><p>Every toy shows our recommended age, and you can shop by age from the menu. If in doubt, tell us about the child and we'll suggest something.</p><h3>Can I return a toy?</h3><p>Unused toys can be returned within 30 days, and returns within the US are free. Personalised items are made to order, so we can only replace them if something went wrong.</p><h3>How does the Craft Club work?</h3><p>Choose a box every month or every two months. You can pause, skip or cancel from your account at any time.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact us",
+      "template": null,
+      "content_html": "<p>We're a small team and we love hearing from you, whether it's a question about ages, a gift you need by Friday or a photo of a very wobbly tower.</p><ul><li>Email: hello@wobblywren.example</li><li>Phone: +1 (802) 555-0148, Monday to Friday, 9 am to 5 pm Eastern</li><li>Workshop: 27 Larkspur Lane, Burlington, VT 05401 (shipping only, no walk-ins)</li></ul>"
+    }
+  ],
+  "blog": {
+    "slug": "play-ideas",
+    "title": "Play ideas",
+    "posts": [
+      {
+        "slug": "rainy-day-games-with-blocks",
+        "title": "Five rainy-day games with one box of blocks",
+        "date": "2026-10-08",
+        "tags": [
+          "Play ideas",
+          "Toddlers"
+        ],
+        "content_html": "<p>A box of wooden blocks is the most hard-working toy in our playroom. Here are five games we play when the rain won't stop.</p><h3>1. The wobble tower</h3><p>Take turns adding one block. Whoever topples it gets to build the base of the next one.</p><h3>2. Block parking</h3><p>Draw parking spaces on paper with a crayon and drive toy cars, or blocks as cars, into the right colour.</p><h3>3. Bridge builders</h3><p>Can you build a bridge a toy train fits under? Then one a teddy can sit on?</p><h3>4. Copy me</h3><p>Build a tiny three-block shape behind a cushion, then see if they can copy it.</p><h3>5. Tidy-up sort</h3><p>Make tidying a game: all the arches first, then the cubes, then the yellow ones.</p>",
+        "image": {
+          "prompt": "A cosy rainy-day playroom scene: a tall wobbly tower of pastel and natural wooden blocks on a cream rug, raindrops on a big window behind, soft grey daylight mixed with a warm lamp glow, a small hand placing the top block, no face.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "choosing-toys-by-age",
+        "title": "How to choose a toy for every age and stage",
+        "date": "2026-10-22",
+        "tags": [
+          "Guides"
+        ],
+        "content_html": "<p>The right toy meets a child exactly where they are, with just enough challenge to keep them coming back. Here is our cheat sheet.</p><h3>0–6 months</h3><p>Faces, contrast, gentle sounds and things to grip: soft rattles, comforters and teethers.</p><h3>6–12 months</h3><p>Cause and effect. Roly-polies that bounce back, stacking rings and anything that rolls.</p><h3>1–2 years</h3><p>Walking, stacking, posting and naming. Push walkers, blocks and first puzzles with big pieces.</p><h3>3–5 years</h3><p>Imagination takes over. Train sets, floor puzzles, crayons and balance bikes.</p><h3>6–8 years and up</h3><p>Projects and challenges: marble runs, craft kits, bug hunts and, eventually, a stunt kite.</p>",
+        "image": {
+          "prompt": "A row of five wooden and plush toys arranged from smallest baby toy to big-kid toy on a long cream shelf (a knitted rattle, a roly-poly bird, a stacking tower, a wooden train, a marble run), soft daylight, no text.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "wrapping-without-waste",
+        "title": "Wrapping without the waste",
+        "date": "2026-11-05",
+        "tags": [
+          "Gifting"
+        ],
+        "content_html": "<p>Every Wobbly Wren gift goes out in recycled kraft paper and a cotton ribbon that can be used again. Here is how we do it.</p><h3>Start with the box</h3><p>A snug box makes neat corners. Fold the paper over twice at the ends before you tape it.</p><h3>Skip the tape</h3><p>A ribbon tied twice around the box holds everything in place and doubles as a hair ribbon or a kite tail later.</p><h3>Add something growing</h3><p>A sprig of rosemary or a dried flower tucked under the bow beats a plastic bow every time.</p>",
+        "image": {
+          "prompt": "Hands wrapping a small box in plain kraft paper on a light wooden table, sky-blue cotton ribbon, dried flowers and a blank cream gift tag nearby, overhead view, warm window light, no faces, no text.",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Shop by age",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "0–6 months",
+            "type": "url",
+            "value": "/products?filter_age=0%E2%80%936%20months",
+            "items": []
+          },
+          {
+            "name": "6–12 months",
+            "type": "url",
+            "value": "/products?filter_age=6%E2%80%9312%20months",
+            "items": []
+          },
+          {
+            "name": "1–2 years",
+            "type": "url",
+            "value": "/products?filter_age=1%E2%80%932%20years",
+            "items": []
+          },
+          {
+            "name": "3–5 years",
+            "type": "url",
+            "value": "/products?filter_age=3%E2%80%935%20years",
+            "items": []
+          },
+          {
+            "name": "6–8 years",
+            "type": "url",
+            "value": "/products?filter_age=6%E2%80%938%20years",
+            "items": []
+          },
+          {
+            "name": "9+ years",
+            "type": "url",
+            "value": "/products?filter_age=9%2B%20years",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Toys",
+        "type": "url",
+        "value": "/categories",
+        "items": [
+          {
+            "name": "Baby & toddler",
+            "type": "category",
+            "value": "baby-toddler",
+            "items": []
+          },
+          {
+            "name": "Wooden toys",
+            "type": "category",
+            "value": "wooden-toys",
+            "items": []
+          },
+          {
+            "name": "Puzzles & games",
+            "type": "category",
+            "value": "puzzles-games",
+            "items": []
+          },
+          {
+            "name": "Arts & crafts",
+            "type": "category",
+            "value": "arts-crafts",
+            "items": []
+          },
+          {
+            "name": "Plush friends",
+            "type": "category",
+            "value": "plush-friends",
+            "items": []
+          },
+          {
+            "name": "Outdoor play",
+            "type": "category",
+            "value": "outdoor-play",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Gifts",
+        "type": "page",
+        "value": "gift-guide",
+        "items": [
+          {
+            "name": "Gift guide",
+            "type": "page",
+            "value": "gift-guide",
+            "items": []
+          },
+          {
+            "name": "Gift sets",
+            "type": "category",
+            "value": "gift-sets",
+            "items": []
+          },
+          {
+            "name": "New baby",
+            "type": "category",
+            "value": "new-baby",
+            "items": []
+          },
+          {
+            "name": "Birthdays",
+            "type": "category",
+            "value": "birthdays",
+            "items": []
+          },
+          {
+            "name": "Stocking fillers",
+            "type": "category",
+            "value": "stocking-fillers",
+            "items": []
+          },
+          {
+            "name": "Under $25",
+            "type": "category",
+            "value": "under-25",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Play ideas",
+        "type": "url",
+        "value": "/blogs/play-ideas",
+        "items": []
+      },
+      {
+        "name": "Our story",
+        "type": "page",
+        "value": "about",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "All toys",
+            "type": "url",
+            "value": "/products",
+            "items": []
+          },
+          {
+            "name": "New arrivals",
+            "type": "url",
+            "value": "/products?sort=newest",
+            "items": []
+          },
+          {
+            "name": "Gift sets",
+            "type": "category",
+            "value": "gift-sets",
+            "items": []
+          },
+          {
+            "name": "Gift guide",
+            "type": "page",
+            "value": "gift-guide",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "page",
+        "value": "faq",
+        "items": [
+          {
+            "name": "Questions & answers",
+            "type": "page",
+            "value": "faq",
+            "items": []
+          },
+          {
+            "name": "Contact us",
+            "type": "page",
+            "value": "contact",
+            "items": []
+          },
+          {
+            "name": "Returns & refunds",
+            "type": "url",
+            "value": "/policies/refund",
+            "items": []
+          },
+          {
+            "name": "Our safety promise",
+            "type": "page",
+            "value": "safety",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Wobbly Wren",
+        "type": "page",
+        "value": "about",
+        "items": [
+          {
+            "name": "Our story",
+            "type": "page",
+            "value": "about",
+            "items": []
+          },
+          {
+            "name": "Play ideas",
+            "type": "url",
+            "value": "/blogs/play-ideas",
+            "items": []
+          },
+          {
+            "name": "Privacy",
+            "type": "url",
+            "value": "/policies/privacy",
+            "items": []
+          },
+          {
+            "name": "Terms",
+            "type": "url",
+            "value": "/policies/terms",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "hero",
+      "size": "1024x1024",
+      "use": "templates/home.json section \"hero\" (play_hero) setting image. Shown as a square in a soft blob, so it is square.",
+      "prompt": "A sunlit, tidy playroom corner seen from a low angle: a wooden rainbow stacking tower, two round roly-poly birds in sunflower and sky blue, pastel wooden blocks and an oatmeal plush bunny on a cream wool rug by a big window, a small child's hand reaching for a block from the edge of the frame (no face), warm morning light, composition centred.",
+      "alt": "A small hand reaches for a block beside a rainbow stacking tower, two roly-poly birds and a plush bunny"
+    },
+    {
+      "key": "promo-new",
+      "size": "1024x1024",
+      "use": "templates/home.json section \"promos\" (promo_cards) cards[0].image (\"New in the toy box\"). Shown in a circle.",
+      "prompt": "A neat cluster of brand-new toys on a mint seamless backdrop: a small wooden marble run, a powder-blue silicone whale night light and a craft kit with felt and yarn, centred, soft light, no text.",
+      "alt": "A wooden marble run, a blue whale night light and a felt and yarn craft kit"
+    },
+    {
+      "key": "promo-gifts",
+      "size": "1024x1024",
+      "use": "templates/home.json section \"promos\" (promo_cards) cards[1].image (\"Presents they'll love\"). Shown in a circle.",
+      "prompt": "A small stack of presents wrapped in plain kraft paper with sky-blue, sunflower and poppy cotton ribbons and a sprig of dried flowers, on a peach seamless backdrop, centred, soft window light, no text.",
+      "alt": "Presents wrapped in kraft paper, tied with sky-blue, yellow and red cotton ribbons"
+    }
+  ],
+  "section_content": [
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "image": {
+            "$image": "hero"
+          },
+          "sticker": "New for autumn",
+          "notes": [
+            {
+              "icon": "gift",
+              "text": "Hand-wrapped with a handwritten card"
+            },
+            {
+              "icon": "truck",
+              "text": "Free US shipping over $60"
+            },
+            {
+              "icon": "shield",
+              "text": "Safety-tested toys"
+            }
+          ]
+        },
+        "categories": {
+          "collections": {
+            "from": "collections",
+            "collections": [
+              "baby-toddler",
+              "wooden-toys",
+              "puzzles-games",
+              "arts-crafts",
+              "plush-friends",
+              "outdoor-play",
+              "gift-sets",
+              "gift-guide"
+            ]
+          }
+        },
+        "ages": {
+          "names": [
+            {
+              "age": "0–6 months",
+              "name": "Newborn"
+            },
+            {
+              "age": "6–12 months",
+              "name": "Baby"
+            },
+            {
+              "age": "1–2 years",
+              "name": "Toddler"
+            },
+            {
+              "age": "3–5 years",
+              "name": "Preschool"
+            },
+            {
+              "age": "6–8 years",
+              "name": "Big kids"
+            },
+            {
+              "age": "9+ years",
+              "name": "Tweens"
+            }
+          ]
+        },
+        "best-sellers": {
+          "products": {
+            "from": "products",
+            "products": [
+              "rainbow-stacking-tower",
+              "snuggle-bunny",
+              "ocean-floor-puzzle",
+              "wobbly-wren-roly-poly",
+              "balance-bike",
+              "marble-run-explorer",
+              "little-engineer-train-set",
+              "sleepy-whale-night-light"
+            ]
+          }
+        },
+        "promos": {
+          "cards": [
+            {
+              "eyebrow": "Just landed",
+              "heading": "New in the toy box",
+              "text": "Fresh picks for curious minds.",
+              "link_label": "Shop new arrivals",
+              "link_href": "/products?sort=newest",
+              "image": {
+                "$image": "promo-new"
+              },
+              "tone": "mint",
+              "doodle": "blocks"
+            },
+            {
+              "eyebrow": "Gift ideas",
+              "heading": "Presents they'll love",
+              "text": "Ideas for every age and budget.",
+              "link_label": "Find a gift",
+              "link_href": "/pages/gift-guide",
+              "image": {
+                "$image": "promo-gifts"
+              },
+              "tone": "peach",
+              "doodle": "gift"
+            }
+          ]
+        },
+        "new-arrivals": {
+          "products": {
+            "from": "products",
+            "products": [
+              "wobbly-wren-roly-poly",
+              "marble-run-explorer",
+              "sleepy-whale-night-light",
+              "craft-club-box",
+              "name-puzzle",
+              "stunt-kite",
+              "rainy-day-art-box",
+              "knitted-fox-rattle"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "templates": [
+        "home",
+        "page.gift-guide"
+      ],
+      "sections": {
+        "gift-finder": {
+          "budgets": {
+            "from": "collections",
+            "collections": [
+              "under-25",
+              "under-50",
+              "treats-over-50"
+            ]
+          },
+          "occasions": {
+            "from": "collections",
+            "collections": [
+              "new-baby",
+              "birthdays",
+              "stocking-fillers"
+            ]
+          },
+          "feature": "gift-sets",
+          "age_source": "attribute"
+        }
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "showcase": {
+          "points": [
+            {
+              "icon": "gift",
+              "text": "Gift wrap and a handwritten card for $4"
+            },
+            {
+              "icon": "truck",
+              "text": "Free US shipping over $60"
+            },
+            {
+              "icon": "return",
+              "text": "Free US returns within 30 days"
+            }
+          ]
+        },
+        "safety": {
+          "intro": "Every Wobbly Wren toy is tested to EN 71 and ASTM F963 before it reaches our shelves."
+        }
+      }
+    },
+    {
+      "templates": [
+        "cart"
+      ],
+      "sections": {
+        "gift-wrap": {
+          "wrap": "gift-wrap-card"
+        }
+      }
+    },
+    {
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "announcement": {
+          "text": "Free US shipping on orders over $60",
+          "link_label": "Gift guide",
+          "link_href": "/pages/gift-guide"
+        }
+      }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "promises": {
+          "items": [
+            {
+              "icon": "gift",
+              "title": "Hand-wrapped gifts",
+              "text": "Kraft paper, cotton ribbon and a handwritten card",
+              "href": "/pages/faq"
+            }
+          ]
+        },
+        "footer": {
+          "tagline": "Joyful, safety-tested toys and gifts for every age and stage."
+        }
+      }
+    }
+  ],
+  "theme_settings": {
+    "card_badge_tags": "new, bestseller"
+  },
+  "theme_settings_notes": "After import (the section settings are in section_content):\n- Theme settings brand: no logo (the header shows the store name in the heading font); leave the announcement empty, since the header group's announcement section carries it."
+}

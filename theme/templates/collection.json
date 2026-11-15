@@ -1,0 +1,33 @@
+{
+  "title": "Collection",
+  "sections": [
+    {
+      "id": "category",
+      "type": "collection_hero",
+      "props": {
+        "collection": "current",
+        "show_image": "show",
+        "show_children": "show",
+        "show_count": "hide",
+        "tone": "sky"
+      }
+    },
+    {
+      "id": "products",
+      "type": "product_shelf",
+      "props": {
+        "products": {
+          "from": "collection",
+          "collection": "current",
+          "limit": 24
+        },
+        "layout": "grid",
+        "columns": "4",
+        "filters": "fold",
+        "age_filter": "show",
+        "show_sort": "show",
+        "show_count": "show"
+      }
+    }
+  ]
+}
