@@ -35,9 +35,9 @@ export const schema = {
     { id: 'show_count', type: 'select', label: 'Product count (the page\'s own list)', options: ['show', 'hide'], default: 'show' },
     { id: 'search_box', type: 'select', label: 'Search box and heading (search page)', options: ['hide', 'show'], default: 'hide' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'sand', 'sky', 'sun', 'mint', 'peach', 'lilac'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -48,7 +48,7 @@ type Props = {
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// The palette's crayon tints: each a theme colour mixed into the page (OKLCH keeps the hue clean), so a new palette
+// The palette's crayon tints: each a theme color mixed into the page (OKLCH keeps the hue clean), so a new palette
 // brings its own; ink reads on every one of them at 10:1 or more in both shipped palettes.
 const TINT: Record<string, string> = {
   sun: 'color-mix(in oklch, var(--uk-color-highlight) 30%, var(--uk-color-bg))',

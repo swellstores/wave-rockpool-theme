@@ -22,9 +22,9 @@ export const schema = {
     { id: 'facts', type: 'select', label: 'Store facts from Swell (checkout, refunds, help, shipping)', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['sky', 'sun', 'mint', 'peach', 'lilac', 'sand'], default: 'sky' },
     { id: 'edge', type: 'select', label: 'Scalloped top edge', options: ['show', 'hide'], default: 'show' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -67,7 +67,7 @@ export default function PromiseStrip(p: Props) {
   const cards = [...own, ...facts].slice(0, 4);
   if (!cards.length) return null;
   const tone = p.tone && Object.hasOwn(TINT, p.tone) ? TINT[p.tone] : TINT.sky;
-  // the scallops take the band's colour: the merchant's background when set, else the tint
+  // the scallops take the band's color: the merchant's background when set, else the tint
   const band = sectionColours(p)?.background ?? tone;
   return (
     <section className={p.edge === 'hide' ? 'promises' : 'promises promises--edge'} style={{ position: 'relative', padding: 'clamp(36px, 5vw, 56px) 0', background: tone, '--promise-tone': band, ...sectionColours(p) } as Record<string, string>}>

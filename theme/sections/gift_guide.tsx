@@ -23,10 +23,10 @@ export const schema = {
     { id: 'occasions', type: 'collection_list', label: 'By occasion: categories (such as New baby or Birthdays)', max: 8 },
     { id: 'feature', type: 'collection', label: 'Featured gift category (beside the finder)' },
     { id: 'feature_label', type: 'text', label: 'Featured category: link label', default: 'Shop now' },
-    { id: 'tone', type: 'select', label: 'Panel colour', options: ['peach', 'sun', 'sky', 'mint', 'lilac', 'sand'], default: 'peach' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'tone', type: 'select', label: 'Panel color', options: ['peach', 'sun', 'sky', 'mint', 'lilac', 'sand'], default: 'peach' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

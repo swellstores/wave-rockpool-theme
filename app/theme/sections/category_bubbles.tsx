@@ -22,9 +22,9 @@ export const schema = {
     { id: 'size', type: 'select', label: 'Tile size', options: ['large', 'small'], default: 'large' },
     { id: 'layout', type: 'select', label: 'On phones', options: ['wrap', 'row'], default: 'row' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'sand', 'sky', 'sun', 'mint', 'peach', 'lilac'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -52,7 +52,7 @@ type Tile = { key: string; name: string; url: string; image: CollectionData['ima
 export default function CategoryBubbles(p: Props) {
   const { t, site } = p;
   const own = p.page_list === 'yes' && site?.page.kind === 'categories';
-  // the chosen list only (an unset data field is a labelled sample in the editor, so nothing falls back silently)
+  // the chosen list only (an unset data field is a labeled sample in the editor, so nothing falls back silently)
   const parent = p.source === 'subcategories' && p.collection && typeof p.collection === 'object' ? p.collection : null;
   const tiles: Tile[] = p.source === 'subcategories'
     ? (parent && Array.isArray(parent.children) ? parent.children : []).map((k) => ({ key: k.slug, name: k.name, url: k.url, image: k.image }))

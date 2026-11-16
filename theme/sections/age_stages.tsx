@@ -26,9 +26,9 @@ export const schema = {
     },
     { id: 'show_count', type: 'select', label: 'Product counts (when every product was read)', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'sand', 'sky', 'sun', 'mint', 'peach', 'lilac'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -48,7 +48,7 @@ const TINT: Record<string, string> = {
   sand: 'var(--uk-color-muted-bg)',
 };
 const CYCLE = ['sun', 'sky', 'peach', 'mint', 'lilac'];
-// Each tile's corner shape and its colour, in turn.
+// Each tile's corner shape and its color, in turn.
 const MARKS = [
   { d: 'M20 3l5 12 12 5-12 5-5 12-5-12-12-5 12-5z', fill: 'var(--uk-color-accent)' },
   { d: 'M20 6a14 14 0 1 1 0 28a14 14 0 1 1 0-28z', fill: 'var(--uk-color-sale)' },
@@ -102,7 +102,7 @@ export default function AgeStages(p: Props) {
       key: v, label: v, href: `${root}${root.includes('?') ? '&' : '?'}filter_${s.id}=${encodeURIComponent(v)}`, count: whole ? s.count : null,
     }));
   }
-  // the chosen source only: an unset data field is a labelled sample in the editor, so nothing falls back silently
+  // the chosen source only: an unset data field is a labeled sample in the editor, so nothing falls back silently
   if (p.source === 'categories') {
     bands = (Array.isArray(p.collections) ? p.collections : []).filter((c) => c && c.url && c.name).slice(0, 10).map((c) => ({ key: c.id, label: c.name, href: c.url, count: null }));
   }

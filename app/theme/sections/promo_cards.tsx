@@ -2,8 +2,8 @@ import { Container, Icon, Image, sectionColours } from 'ui-kit';
 import type { ImageData, SiteInfo } from 'ui-kit';
 
 // Two or three big, cheerful cards that point shoppers somewhere (new arrivals, a gift guide, a category): each a
-// crayon-coloured panel with the merchant's words, a pill button and a photo in a circle, or, without a photo, a small
-// doodle in the store's colours so a new store looks finished. The whole card is the link.
+// crayon-colored panel with the merchant's words, a pill button and a photo in a circle, or, without a photo, a small
+// doodle in the store's colors so a new store looks finished. The whole card is the link.
 export const schema = {
   label: 'Promo cards',
   fields: [
@@ -16,7 +16,7 @@ export const schema = {
         { id: 'link_label', type: 'text', label: 'Button' },
         { id: 'link_href', type: 'url', label: 'Link' },
         { id: 'image', type: 'image', label: 'Photo' },
-        { id: 'tone', type: 'select', label: 'Colour', options: ['sun', 'sky', 'peach', 'mint', 'lilac', 'accent'], default: 'sun' },
+        { id: 'tone', type: 'select', label: 'Color', options: ['sun', 'sky', 'peach', 'mint', 'lilac', 'accent'], default: 'sun' },
         { id: 'doodle', type: 'select', label: 'Doodle (without a photo)', options: ['stars', 'gift', 'blocks', 'heart'], default: 'stars' },
       ],
       default: [
@@ -24,9 +24,9 @@ export const schema = {
         { eyebrow: 'Gift ideas', heading: 'Presents they\'ll love', text: 'Ideas for every age and budget.', link_label: 'Find a gift', link_href: '/categories', tone: 'peach', doodle: 'gift' },
       ],
     },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

@@ -2,7 +2,7 @@ import { Container, Icon, Image, ProductForm, sectionColours } from 'ui-kit';
 import type { CartData, ProductData, SiteInfo, Translate } from 'ui-kit';
 
 // "Make it a gift" in the cart (and so in the cart drawer, which shows the cart page's cart sections): the merchant's
-// own gift wrap product, picked here, with its price and choices (a message as its text option, a ribbon colour as a
+// own gift wrap product, picked here, with its price and choices (a message as its text option, a ribbon color as a
 // choice: whatever the product has) and an add button, all Swell's own product and cart. Once the wrap is in the cart
 // it says so instead of offering it again. Nothing on an empty cart, or before a wrap product is picked.
 // The order's gift message box itself is the cart summary's note (Swell's cart comments, kept on the order).
@@ -14,10 +14,10 @@ export const schema = {
     { id: 'cart', type: 'cart', label: 'Cart', default: 'current' },
     { id: 'wrap', type: 'product', label: 'Gift wrap product (create it in Swell first)' },
     { id: 'show_photo', type: 'select', label: 'Wrap photo', options: ['show', 'hide'], default: 'show' },
-    { id: 'tone', type: 'select', label: 'Panel colour', options: ['sun', 'peach', 'sky', 'mint', 'lilac', 'sand'], default: 'sun' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'tone', type: 'select', label: 'Panel color', options: ['sun', 'peach', 'sky', 'mint', 'lilac', 'sand'], default: 'sun' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

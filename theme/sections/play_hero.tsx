@@ -3,7 +3,7 @@ import type { ImageData, SiteInfo } from 'ui-kit';
 
 // The home page's playful opening: the merchant's words and buttons beside a photo in a soft blob (or arch, circle,
 // rounded square) on a crayon-tinted band with a few confetti shapes, an optional round sticker on the photo and up to
-// three little promises under the buttons. Without a photo, a drawing in the store's own colours (a rainbow over
+// three little promises under the buttons. Without a photo, a drawing in the store's own colors (a rainbow over
 // stacked blocks and a ball) stands in, so a new store looks finished before it has photography. Everything shown is
 // the merchant's own copy; nothing here states a fact about the store.
 export const schema = {
@@ -31,9 +31,9 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -62,7 +62,7 @@ const SHAPES: Record<string, string> = {
 };
 const ICONS = ['gift', 'truck', 'heart', 'star', 'leaf', 'shield', 'sparkle', 'return'] as const;
 
-// A drawing in the store's colours: a rainbow over two clouds, three stacked blocks, a striped ball and sparkles.
+// A drawing in the store's colors: a rainbow over two clouds, three stacked blocks, a striped ball and sparkles.
 function ToyArt() {
   return (
     <svg viewBox="0 0 400 360" width="100%" height="100%" aria-hidden="true" focusable="false" className="hero-art" style={{ display: 'block', overflow: 'visible' }}>
