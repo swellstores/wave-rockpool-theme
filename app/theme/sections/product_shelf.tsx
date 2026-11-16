@@ -295,7 +295,7 @@ export default function ProductShelf(p: Props) {
   const emptyText = chosen ? t('filter.empty') : search ? (query ? t('search.empty') : '') : t('collection.empty');
   const head = p.eyebrow || p.heading || p.link_label || p.text;
   const level = head || search ? 3 : 2;
-  const sizes = row ? '(max-width: 600px) 72vw, 300px' : `(max-width: 600px) 50vw, (max-width: 1200px) ${Math.round(100 / Math.min(columns, 3))}vw, ${Math.round(1360 / columns)}px`;
+  const sizes = row ? '(max-width: 600px) calc(72vw - 47px), 300px' : `(max-width: 600px) calc(50vw - 31px), (max-width: 1200px) ${Math.round(100 / Math.min(columns, 3))}vw, ${Math.round((1104 - (columns - 1) * 16) / columns)}px`;
   const cards = items.map((x, i) => (
     <li key={x.id} className="shelf-item" style={{ display: 'flex', minWidth: 0, scrollSnapAlign: row ? 'start' : undefined }}>
       <Card p={x} t={t} look={look} index={i} priority={main && i < columns} level={level} sizes={sizes} />

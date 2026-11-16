@@ -106,7 +106,7 @@ export default function ProductShowcase(p: Props) {
           <div className="show-gallery" style={{ position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + 24px)', minWidth: 0 }}>
             <div className="uk-media show-stage" style={{ position: 'relative', aspectRatio: '1 / 1', borderRadius: 'clamp(22px, 3vw, 36px)', background: stage }}>
               {main ? (
-                <Image image={main} sizes="(max-width: 900px) 100vw, 55vw" priority variantImage />
+                <Image image={main} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(53.9vw - 52px), 596px" priority variantImage />
               ) : (
                 <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-muted)' }}><Icon name="gift" size={80} /></span>
               )}

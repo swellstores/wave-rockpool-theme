@@ -81,7 +81,7 @@ export default function CollectionHero(p: Props) {
             <div className="cat-photo" style={{ position: 'relative', justifySelf: 'center', width: '100%', maxWidth: 460, aspectRatio: '5 / 4' }}>
               <span aria-hidden="true" style={{ position: 'absolute', inset: '8% -3% -5% 6%', borderRadius: '58% 42% 46% 54% / 48% 56% 44% 52%', background: TINT.sun }} />
               <span style={{ position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: '46% 54% 42% 58% / 52% 44% 56% 48%', border: '6px solid var(--uk-color-surface)', background: 'var(--uk-color-tile)' }}>
-                <Image image={image} sizes="(max-width: 900px) 92vw, 460px" priority />
+                <Image image={image} sizes="(max-width: 700px) 240px, (max-width: 900px) 92vw, 460px" priority />
               </span>
             </div>
           </div>
