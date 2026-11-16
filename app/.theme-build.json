@@ -3,7 +3,9 @@
   "core": "../../theme-core",
   "theme": "../../theme-kids",
   "files": {
-    "swell.json": "7b508aa92e742bd24981f1672e5da08863eb916a5bf96a43421bdc8feb87d9e2",
+    ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
+    "DESCRIPTION.md": "1891e45de2ed6a9da92f540b05065ee607c3a18f4f8b8f0f16b396cfed0550e5",
+    "swell.json": "84e1cfb74215f98185cb368c138bac69053d3589190fb5363cd2123c7fa2e7be",
     "theme/blocks/collection_card.tsx": "ad37d0f7982a46f931a5ea0cd1cb215a4186e41ac147c1dd4e3e099ab72f94f8",
     "theme/blocks/hotspot.tsx": "b6384925cc674f15cc1fb1e4c30edb10e668bcbdc4c84a7633f6fd219f21ba94",
     "theme/blocks/link_column.tsx": "3d3bec86078dcf702fc8368d0ac8f1941217064b09350e060946e2dc6f04e8a8",
