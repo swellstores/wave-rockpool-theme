@@ -3,8 +3,7 @@
   "name": "Rockpool",
   "type": "theme",
   "version": "0.1.0",
-  "description": "A bright, playful theme for toy shops and baby and kids brands",
-  "full_description": "A bright, playful theme for toy shops, baby and kids brands and gift stores: shop by age, round category tiles, a gift finder, gift wrap, gift sets, and safety and specs on every product.",
+  "description": "A bright, playful theme for toy shops, kids brands and gift stores",
   "preview_src": "assets/preview.png",
   "preview_mobile_src": "assets/preview-mobile.png",
   "theme": {
