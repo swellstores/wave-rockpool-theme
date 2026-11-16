@@ -2454,6 +2454,18 @@
           "tagline": "Joyful, safety-tested toys and gifts for every age and stage."
         }
       }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "eyebrow": "Toys & gifts for little ones",
+          "heading": "Little things for big imaginations",
+          "text": "Thoughtfully chosen toys, books and gifts for every age and stage."
+        }
+      }
     }
   ],
   "theme_settings": {

@@ -20,8 +20,8 @@ export const schema = {
         { id: 'doodle', type: 'select', label: 'Doodle (without a photo)', options: ['stars', 'gift', 'blocks', 'heart'], default: 'stars' },
       ],
       default: [
-        { eyebrow: 'Just landed', heading: 'New in the toy box', text: 'Fresh picks for curious minds.', link_label: 'Shop new arrivals', link_href: '/products?sort=newest', tone: 'mint', doodle: 'blocks' },
-        { eyebrow: 'Gift ideas', heading: 'Presents they\'ll love', text: 'Ideas for every age and budget.', link_label: 'Find a gift', link_href: '/categories', tone: 'peach', doodle: 'gift' },
+        { eyebrow: 'Just landed', heading: 'New arrivals', text: 'See what\'s just arrived.', link_label: 'Shop new arrivals', link_href: '/products?sort=newest', tone: 'mint', doodle: 'blocks' },
+        { eyebrow: 'Gift ideas', heading: 'Shop gifts', text: 'Ideas for every age and budget.', link_label: 'Find a gift', link_href: '/categories', tone: 'peach', doodle: 'gift' },
       ],
     },
     { id: 'background_colour', type: 'color', label: 'Background color' },

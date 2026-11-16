@@ -9,9 +9,9 @@ import type { ImageData, SiteInfo } from 'ui-kit';
 export const schema = {
   label: 'Playful hero',
   fields: [
-    { id: 'eyebrow', type: 'text', label: 'Small line above the heading', default: 'Toys & gifts for little ones' },
-    { id: 'heading', type: 'text', label: 'Heading', default: 'Little things for big imaginations' },
-    { id: 'text', type: 'textarea', label: 'Text', default: 'Thoughtfully chosen toys, books and gifts for every age and stage.' },
+    { id: 'eyebrow', type: 'text', label: 'Small line above the heading', default: 'Toys and gifts' },
+    { id: 'heading', type: 'text', label: 'Heading', default: 'Discover our latest products' },
+    { id: 'text', type: 'textarea', label: 'Text', default: 'Shop toys, books and gifts for every age.' },
     { id: 'primary_label', type: 'text', label: 'Main button', default: 'Shop toys' },
     { id: 'primary_href', type: 'url', label: 'Main button link', default: '/products' },
     { id: 'secondary_label', type: 'text', label: 'Second button', default: 'Shop by category' },

@@ -5,9 +5,9 @@
       "id": "hero",
       "type": "play_hero",
       "props": {
-        "eyebrow": "Toys & gifts for little ones",
-        "heading": "Little things for big imaginations",
-        "text": "Thoughtfully chosen toys, books and gifts for every age and stage.",
+        "eyebrow": "Toys and gifts",
+        "heading": "Discover our latest products",
+        "text": "Shop toys, books and gifts for every age.",
         "primary_label": "Shop toys",
         "primary_href": "/products",
         "secondary_label": "Shop by category",
@@ -77,8 +77,8 @@
         "cards": [
           {
             "eyebrow": "Just landed",
-            "heading": "New in the toy box",
-            "text": "Fresh picks for curious minds.",
+            "heading": "New arrivals",
+            "text": "See what's just arrived.",
             "link_label": "Shop new arrivals",
             "link_href": "/products?sort=newest",
             "tone": "mint",
@@ -86,7 +86,7 @@
           },
           {
             "eyebrow": "Gift ideas",
-            "heading": "Presents they'll love",
+            "heading": "Shop gifts",
             "text": "Ideas for every age and budget.",
             "link_label": "Find a gift",
             "link_href": "/categories",
