@@ -18,7 +18,7 @@
       "features": ["gift_message", "bundles", "quick_add", "filters", "journal"],
       "catalog_sizes": ["some", "lots"],
       "best_for": "Toy shops, baby and kids brands, and gift stores",
-      "demo_url": "https://wobbly-wren-demo--etp6uoix.swell.store/__demo"
+      "demo_url": "https://wobbly-wren-demo--etp6uoix--preview.swell.store/__demo"
     },
     "apps": []
   }
