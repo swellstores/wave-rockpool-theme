@@ -13,8 +13,8 @@ import type { ProductData, SiteInfo, Translate } from 'ui-kit';
 // and the primary form (the one whose choice goes into the address). The theme setting "Quantity box"
 // (site.theme_settings.quantity_box) still hides the Quantity block, and the gallery stays clear of a sticky header
 // (ui-kit's --uk-header-sticky: the header's height while it stays in view, else 0). The retired fields are what blocks
-// hold now; a template from before blocks gets the default blocks and its old values for them are not shown (the
-// purchase option chosen first is the store's first again).
+// hold now; a template from before blocks gets the default blocks with its old values carried into them (migrate: the
+// purchase option chosen first goes to the Purchase options block's own "Chosen first").
 export const schema = {
   label: 'Product showcase',
   fields: [
@@ -61,6 +61,15 @@ export const schema = {
       { type: 'pairs_with', props: { products: { from: 'up_sells', limit: 3 } } }, { type: 'product_description' },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'product_facts', props: { facts: 'facts' } },
+      { block: 'purchase_options', props: { first: 'purchase_default' } },
+      { block: 'product_addons', props: { products: 'addons' } },
+      { block: 'gift_line', props: { gift_note: 'gift_note' } },
+      { block: 'pairs_with', props: { products: 'pairs' } },
+      { add: 'promises', props: { points: 'points' }, after: 'pairs_with' },
+      { add: 'collapsible_row', items: 'details', props: { title: 'title', text: 'body' }, set: { open: 'closed' }, first: { open: 'open' }, after: 'product_description' },
+    ],
   },
 } as const;
 
@@ -141,17 +150,17 @@ export const styles = `
 & .show-buy [data-block-type="product_description"] .uk-heading { font-size: var(--uk-heading-sm); }
 & .show-buy .uk-product-info > div:not([data-block]):not(.uk-product-rows) { display: grid; gap: var(--uk-space-3); }
 & .show-buy .uk-product-info > div:not([data-block]) > [data-block]:empty, & .show-buy .uk-product-info > div:not([data-block]):not(:has(> [data-block]:not(:empty))) { display: none; }
-& .show-buy [data-block-type="product_breadcrumbs"] > div { margin-bottom: 0 !important; }
+& .show-buy .uk-product-trail { margin-bottom: 0; }
 & .show-buy [data-block-type="product_title"] > .uk-heading { margin: 0 !important; font-size: var(--uk-heading-lg); }
 & .show-buy .uk-product-info > div:has([data-block-type="product_rating"]:not(:empty)) [data-block-type="product_title"] > .uk-heading, & .show-buy .uk-product-info > div:has(+ [data-block-type="product_facts"]:not(:empty)) [data-block-type="product_title"] > .uk-heading { margin-bottom: .45em !important; }
-& .show-buy [data-block-type="product_rating"] > p { margin: 0 !important; }
+& .show-buy .uk-product-rating { margin: 0; }
 & .show-buy [data-block-type="product_rating"] .uk-stars { display: inline-flex; gap: 2px; color: var(--uk-color-highlight); }
 & .show-buy [data-block-type="product_rating"] .uk-stars svg { width: 18px; height: 18px; }
 & .show-buy [data-block-type="product_rating"] .uk-stars svg[fill="none"] { display: none; }
 & .show-buy .uk-product-info > div:not([data-block]) + [data-block-type="product_facts"] { margin-top: calc(var(--uk-space-3) - var(--uk-space-5) + 4px); }
 & .show-noqty [data-block-type="product_quantity"] { display: none !important; }
 & .show-buy [data-block-type="pairs_with"] > div { display: grid; gap: var(--uk-space-3); padding: var(--uk-space-4); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); box-shadow: inset 0 0 0 2px var(--uk-color-line); }
-& .show-buy [data-block-type="pairs_with"] h2 { margin: 0 !important; font-family: var(--uk-font-heading); font-size: var(--uk-text-md) !important; font-weight: 600 !important; }
+& .show-buy .uk-pairs-heading { margin: 0; font-family: var(--uk-font-heading); font-size: var(--uk-text-md); font-weight: 600; }
 & .show-buy [data-block-type="promises"] ul { padding: 0 !important; background: none !important; border-radius: 0 !important; color: var(--uk-color-ink) !important; }
 & .show-buy [data-block-type="promises"] li { gap: 12px !important; }
 & .show-buy [data-block-type="promises"] li > span { place-items: center; width: 34px; height: 34px; border-radius: 999px; background: color-mix(in oklch, var(--uk-color-highlight) 30%, var(--uk-color-bg)); color: var(--uk-color-ink) !important; }

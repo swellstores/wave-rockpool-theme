@@ -61,7 +61,9 @@
         {
           "id": "purchase_options",
           "type": "purchase_options",
-          "props": {}
+          "props": {
+            "first": "one_time"
+          }
         },
         {
           "id": "product_addons",

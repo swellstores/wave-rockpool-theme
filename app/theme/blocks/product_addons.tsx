@@ -1,12 +1,12 @@
 import type { ProductList, SectionContext, SiteInfo, Translate } from 'ui-kit';
 import { pricesHiddenFor, productFormId, quickAddable, sectionProduct } from 'ui-kit';
 
-// A product section's block: add-ons ticked into the same add to cart (its cross-sells by default, e.g. batteries or
-// gift wrap), each a checkbox in the column's product form. Only products that add in one click, never the product
-// itself, at most two; nothing without any, or while prices are hidden.
+// A product section's block: tick boxes that add other products (its cross-sells by default) with it, in the column's
+// product form (form=), as a product form's own add-ons: only products that add in one click, never the product
+// itself, at most two. Nothing without any, or while prices are hidden.
 export const schema = {
   label: 'Add-ons',
-  icon: 'package',
+  icon: 'list',
   fields: [
     { id: 'products', type: 'product_list', label: 'Add-ons (the product\'s cross-sells)', max: 2, default: { from: 'cross_sells', limit: 2 } },
   ],

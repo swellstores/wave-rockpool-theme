@@ -2446,7 +2446,9 @@
             {
               "id": "purchase_options",
               "type": "purchase_options",
-              "props": {}
+              "props": {
+                "first": "one_time"
+              }
             },
             {
               "id": "product_addons",
@@ -2491,7 +2493,7 @@
               "props": {
                 "points": [
                   {
-                    "icon": "check",
+                    "icon": "gift",
                     "text": "Gift wrap and a handwritten card for $4"
                   },
                   {
