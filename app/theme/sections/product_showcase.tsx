@@ -161,10 +161,10 @@ export const styles = `
 & .show-noqty [data-block-type="product_quantity"] { display: none !important; }
 & .show-buy [data-block-type="pairs_with"] > div { display: grid; gap: var(--uk-space-3); padding: var(--uk-space-4); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); box-shadow: inset 0 0 0 2px var(--uk-color-line); }
 & .show-buy .uk-pairs-heading { margin: 0; font-family: var(--uk-font-heading); font-size: var(--uk-text-md); font-weight: 600; }
-& .show-buy [data-block-type="promises"] ul { padding: 0 !important; background: none !important; border-radius: 0 !important; color: var(--uk-color-ink) !important; }
-& .show-buy [data-block-type="promises"] li { gap: 12px !important; }
-& .show-buy [data-block-type="promises"] li > span { place-items: center; width: 34px; height: 34px; border-radius: 999px; background: color-mix(in oklch, var(--uk-color-highlight) 30%, var(--uk-color-bg)); color: var(--uk-color-ink) !important; }
-& .show-buy [data-block-type="promises"] li svg { width: 17px; height: 17px; }
+& .show-buy .uk-promises { padding: 0; background: none; border-radius: 0; color: var(--uk-color-ink); }
+& .show-buy .uk-promise { gap: 12px; }
+& .show-buy .uk-promise-icon { place-items: center; width: 34px; height: 34px; border-radius: 999px; background: color-mix(in oklch, var(--uk-color-highlight) 30%, var(--uk-color-bg)); color: var(--uk-color-ink); }
+& .show-buy .uk-promise-icon svg { width: 17px; height: 17px; }
 @media (max-width: 900px) {
   & .show-gallery { position: static !important; }
   & .show-thumbs { grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: 72px; overflow-x: auto; padding-bottom: 6px !important; }
