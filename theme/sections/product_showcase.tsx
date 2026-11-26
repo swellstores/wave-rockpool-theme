@@ -1,71 +1,79 @@
 import type { ReactElement } from 'react';
-import { Breadcrumbs, Container, Heading, Icon, Image, ProductForm, RichText, SellList } from 'ui-kit';
-import type { ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
+import { Container, Icon, Image, pricesHiddenFor, ProductInfo } from 'ui-kit';
+import type { ProductData, SiteInfo, Translate } from 'ui-kit';
 
 // A toy's page: a big, soft gallery beside the buy box. Everything about the product comes from the store: its photos,
-// name, rating (a reviews app's), price, options, stock, purchase options, attributes and bundle items. Under the name,
-// up to four quick facts read from the product's attributes by name (age, pieces, players, batteries: only those it
-// has). The buy box is ui-kit's add-to-cart form, with the product's cross-sells as one-tap add-ons (batteries, gift
-// wrap) and its up-sells as "Pairs with". A "gift wrap available" note shows when the product has a gift option of its
-// own. The merchant's promises and notes sit underneath. Only the page's own product (its address is the page's) gets
-// the page's heading (h1) and the primary form (the one whose choice goes into the address). The quantity box is the
-// theme's own setting (site.theme_settings.quantity_box), and the gallery stays clear of a sticky header (ui-kit's
-// --uk-header-sticky: the header's height while it stays in view, else 0).
+// name, rating (a reviews app's), price, options, stock, purchase options, attributes and bundle items. The buy box is
+// blocks (2026-11-25), in the order the merchant sets: by default the trail, name and rating, the quick facts (read
+// from the product's attributes by name: age, pieces, players, batteries, only those it has), the price, options,
+// purchase choices, the product's cross-sells as one-tap add-ons (batteries, gift wrap), the quantity and buy buttons
+// (one product form wherever they sit: ui-kit ProductInfo), the "gift wrap available" and set-size line, its up-sells as
+// "Pairs with" and the description; promises, notes (collapsible rows), text and app blocks go anywhere. The buy buttons
+// can be hidden, never removed. Only the page's own product (its address is the page's) gets the page's heading (h1)
+// and the primary form (the one whose choice goes into the address). The theme setting "Quantity box"
+// (site.theme_settings.quantity_box) still hides the Quantity block, and the gallery stays clear of a sticky header
+// (ui-kit's --uk-header-sticky: the header's height while it stays in view, else 0). The retired fields are what blocks
+// hold now; a template from before blocks gets the default blocks and its old values for them are not shown (the
+// purchase option chosen first is the store's first again).
 export const schema = {
   label: 'Product showcase',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
     {
-      id: 'facts', type: 'list', label: 'Quick facts under the name (product attributes, by name)', max: 4,
+      id: 'facts', type: 'list', label: 'Quick facts under the name (product attributes, by name)', max: 4, retired: true,
       item: [
         { id: 'name', type: 'text', label: 'Attribute name' },
         { id: 'icon', type: 'select', label: 'Icon', options: ['sparkle', 'box', 'user', 'check', 'ruler', 'leaf', 'shield', 'clock', 'heart', 'star'], default: 'check' },
       ],
-      default: [{ name: 'Age', icon: 'sparkle' }, { name: 'Pieces', icon: 'box' }, { name: 'Players', icon: 'user' }, { name: 'Batteries', icon: 'check' }],
     },
-    { id: 'purchase_default', type: 'select', label: 'Purchase option chosen first (when the product sells once and by subscription)', options: ['one_time', 'subscribe'], default: 'one_time' },
-    { id: 'addons', type: 'product_list', label: 'Add-ons in the buy box (its cross-sells, e.g. batteries, gift wrap)', max: 2, default: { from: 'cross_sells', limit: 2 } },
-    { id: 'pairs', type: 'product_list', label: 'Pairs with (the product\'s up-sells)', max: 4, default: { from: 'up_sells', limit: 3 } },
-    { id: 'gift_note', type: 'select', label: '"Gift wrap available" when the product has a gift option', options: ['show', 'hide'], default: 'show' },
+    { id: 'purchase_default', type: 'select', label: 'Purchase option chosen first (when the product sells once and by subscription)', options: ['one_time', 'subscribe'], retired: true },
+    { id: 'addons', type: 'product_list', label: 'Add-ons in the buy box (its cross-sells, e.g. batteries, gift wrap)', max: 2, retired: true },
+    { id: 'pairs', type: 'product_list', label: 'Pairs with (the product\'s up-sells)', max: 4, retired: true },
+    { id: 'gift_note', type: 'select', label: '"Gift wrap available" when the product has a gift option', options: ['show', 'hide'], retired: true },
     {
-      id: 'points', type: 'list', label: 'Promises (your own, such as free gift wrap)', max: 4,
+      id: 'points', type: 'list', label: 'Promises (your own, such as free gift wrap)', max: 4, retired: true,
       item: [
         { id: 'icon', type: 'select', label: 'Icon', options: ['truck', 'return', 'gift', 'shield', 'heart', 'leaf', 'clock', 'check'], default: 'check' },
         { id: 'text', type: 'text', label: 'Text' },
       ],
-      default: [],
     },
     {
-      id: 'details', type: 'list', label: 'Notes on every product (put product facts in its description or attributes)', max: 6,
+      id: 'details', type: 'list', label: 'Notes on every product (put product facts in its description or attributes)', max: 6, retired: true,
       item: [
         { id: 'title', type: 'text', label: 'Title' },
         { id: 'body', type: 'textarea', label: 'Text' },
       ],
-      default: [],
     },
     { id: 'gallery', type: 'select', label: 'Gallery background', options: ['crayon', 'plain'], default: 'crayon' },
   ],
-  blocks: { types: ['text'], max: 4 },
+  blocks: {
+    types: [
+      'product_breadcrumbs', 'product_title', 'product_rating', 'product_facts', 'product_price', 'variant_picker', 'purchase_options', 'product_addons',
+      'product_quantity', 'add_to_cart', 'gift_line', 'pairs_with', 'product_description', 'product_specs', 'product_stock', 'bundle_items', 'promises',
+      'collapsible_row', 'text', 'app_block',
+    ],
+    max: 30,
+    default: [
+      { type: 'product_breadcrumbs' }, { type: 'product_title' }, { type: 'product_rating' },
+      { type: 'product_facts', props: { facts: [{ name: 'Age', icon: 'sparkle' }, { name: 'Pieces', icon: 'box' }, { name: 'Players', icon: 'user' }, { name: 'Batteries', icon: 'check' }] } },
+      { type: 'product_price' }, { type: 'variant_picker' }, { type: 'purchase_options' }, { type: 'product_addons', props: { products: { from: 'cross_sells', limit: 2 } } },
+      { type: 'product_quantity' }, { type: 'add_to_cart' }, { type: 'gift_line', props: { gift_note: 'show' } },
+      { type: 'pairs_with', props: { products: { from: 'up_sells', limit: 3 } } }, { type: 'product_description' },
+    ],
+    required: ['add_to_cart'],
+  },
 } as const;
 
 type Props = {
-  blocks?: ReactElement[]; // core text blocks, under the buy box
+  blocks?: ReactElement[]; // the buy box's blocks
   t: Translate; site?: SiteInfo;
-  product?: ProductData | null; facts?: { name?: string; icon?: string }[]; purchase_default?: string;
-  addons?: ProductList | null; pairs?: ProductList | null; gift_note?: string; points?: { icon?: string; text?: string }[]; details?: { title?: string; body?: string }[];
-  gallery?: string;
+  product?: ProductData | null; gallery?: string;
 };
 
 const TINT: Record<string, string> = {
   sun: 'color-mix(in oklch, var(--uk-color-highlight) 30%, var(--uk-color-bg))',
   sky: 'color-mix(in oklch, var(--uk-color-accent) 16%, var(--uk-color-bg))',
-  peach: 'color-mix(in oklch, var(--uk-color-sale) 16%, var(--uk-color-bg))',
-  mint: 'color-mix(in oklch, var(--uk-color-success) 20%, var(--uk-color-bg))',
 };
-const FACT_ICONS = ['sparkle', 'box', 'user', 'check', 'ruler', 'leaf', 'shield', 'clock', 'heart', 'star'] as const;
-const POINT_ICONS = ['truck', 'return', 'gift', 'shield', 'heart', 'leaf', 'clock', 'check'] as const;
-const FACT_TINTS = ['sky', 'sun', 'mint', 'peach'];
-const GIFT_RE = /gift|wrap/i;
 
 export default function ProductShowcase(p: Props) {
   const { t } = p;
@@ -74,30 +82,10 @@ export default function ProductShowcase(p: Props) {
   const own = p.site?.page.kind === 'product' && item.url === p.site.page.path;
   const main = item.selected?.image ?? item.image;
   const photos = Array.isArray(item.images) ? item.images : [];
-  const attrs = Array.isArray(item.attributes) ? item.attributes : [];
-  const facts = (Array.isArray(p.facts) ? p.facts : []).flatMap((f) => {
-    const key = (f?.name ?? '').trim().toLowerCase();
-    const a = key ? attrs.find((x) => x && typeof x.name === 'string' && x.name.trim().toLowerCase() === key) : null;
-    const value = a && Array.isArray(a.values) ? a.values.filter(Boolean).join(', ') : '';
-    return value && a ? [{ key: a.id, name: a.name, value, icon: FACT_ICONS.includes(f.icon as (typeof FACT_ICONS)[number]) ? (f.icon as (typeof FACT_ICONS)[number]) : 'check' }] : [];
-  }).slice(0, 4);
-  const points = (Array.isArray(p.points) ? p.points : []).filter((pt) => pt && pt.text);
-  const details = (Array.isArray(p.details) ? p.details : []).filter((d) => d && (d.title || d.body));
-  const rating = item.rating && item.rating.count > 0 && t('product.rating') ? item.rating : null;
-  const giftReady = p.gift_note !== 'hide' && (Array.isArray(item.options) ? item.options : []).some((o) => o && typeof o.name === 'string' && GIFT_RE.test(o.name)) && t('showcase.gift_ready');
   const sold = !!item.price && !item.available;
   const off = item.compare_at && item.price && item.compare_at.amount > 0 ? Math.round((1 - item.price.amount / item.compare_at.amount) * 100) : 0;
   const bundle = item.type === 'bundle' && Array.isArray(item.bundle) ? item.bundle : [];
-  // the theme's settings (every one filled in by the platform; without them, the defaults)
-  const ts = p.site?.theme_settings ?? {};
-  const labels = {
-    add: t('product.add_to_cart'), sold_out: t('product.sold_out'), unavailable: t('product.unavailable'), preorder: t('product.preorder'), backorder: t('product.backorder'),
-    was: t('product.was'), now: t('product.now'), quantity: ts.quantity_box === false ? '' : t('common.quantity'), purchase: t('product.purchase_options'), one_time: t('product.one_time'),
-    subscribe: t('product.subscribe'), trial: t('product.trial'), save: (percent: number) => t('product.save', { percent }),
-    delivered: (every: string) => t('product.delivered', { every }), billed: (every: string) => t('product.billed', { every }),
-    payments: (count: number) => t('product.payments', { count }), trial_then: (days: string, price: string) => t('product.trial_then', { days, price }),
-    promise: t('product.promise'), addons: t('product.addons'), addon: (name: string, price: string) => t('product.addon', { name, price }),
-  };
+  const hidden = pricesHiddenFor(p.site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: p.site?.theme_settings?.apply_page });
   const stage = p.gallery === 'plain' ? 'var(--uk-color-tile)' : TINT.sky;
   return (
     <section className="show" style={{ padding: 'var(--uk-space-6) 0 var(--uk-section-sm)' }}>
@@ -131,85 +119,8 @@ export default function ProductShowcase(p: Props) {
               </ul>
             ) : null}
           </div>
-          <div className="show-buy" style={{ display: 'grid', gap: 'var(--uk-space-5)', minWidth: 0 }}>
-            <div style={{ display: 'grid', gap: 'var(--uk-space-3)' }}>
-              <Breadcrumbs items={[t('navigation.home') ? { name: t('navigation.home'), url: '/' } : null, item.category, { name: item.name, url: item.url }]} label={t('navigation.breadcrumb')} />
-              <Heading level={own ? 1 : 2} size="lg">{item.name}</Heading>
-              {rating ? (
-                <p style={{ display: 'flex', alignItems: 'center', gap: 10, margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-                  <span aria-hidden="true" style={{ display: 'inline-flex', gap: 2, color: 'var(--uk-color-highlight)' }}>
-                    {Array.from({ length: Math.round(Math.min(5, Math.max(0, rating.average))) }, (_, i) => <Icon key={i} name="star" size={18} />)}
-                  </span>
-                  {t('product.rating', { average: String(Math.round(rating.average * 10) / 10), count: String(rating.count) })}
-                </p>
-              ) : null}
-              {facts.length ? (
-                <ul className="show-facts" style={{ display: 'flex', flexWrap: 'wrap', gap: 8, margin: '4px 0 0', padding: 0, listStyle: 'none' }}>
-                  {facts.map((f, i) => {
-                    const turn = i % FACT_TINTS.length;
-                    const crayon = FACT_TINTS[turn];
-                    return (
-                      <li key={f.key} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '6px 12px 6px 6px', borderRadius: 999, background: TINT[crayon], color: 'var(--uk-color-ink)', fontSize: 'var(--uk-text-sm)' }}>
-                        <span aria-hidden="true" style={{ display: 'inline-grid', placeItems: 'center', width: 26, height: 26, borderRadius: 999, background: 'var(--uk-color-surface)', color: 'var(--uk-color-accent)' }}><Icon name={f.icon} size={15} /></span>
-                        <span><span style={{ fontWeight: 400 }}>{`${f.name}: `}</span><strong style={{ fontWeight: 700 }}>{f.value}</strong></span>
-                      </li>
-                    );
-                  })}
-                </ul>
-              ) : null}
-            </div>
-            <ProductForm product={item} labels={labels} primary={own} locale={p.site?.locale} purchaseDefault={p.purchase_default === 'subscribe' ? 'subscription' : 'standard'} addons={p.addons} />
-            {p.blocks}
-            {giftReady || bundle.length ? (
-              <ul style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 20px', margin: 0, padding: 0, listStyle: 'none', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-ink)' }}>
-                {giftReady ? (
-                  <li style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                    <span aria-hidden="true" style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="gift" size={18} /></span>
-                    {t('showcase.gift_ready')}
-                  </li>
-                ) : null}
-                {bundle.length && t('showcase.set_count') ? (
-                  <li style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-                    <span aria-hidden="true" style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="box" size={18} /></span>
-                    <a href="#set-contents" style={{ color: 'inherit', textUnderlineOffset: 3 }}>{t('showcase.set_count', { count: bundle.reduce((n, b) => n + (b.quantity > 0 ? b.quantity : 1), 0) })}</a>
-                  </li>
-                ) : null}
-              </ul>
-            ) : null}
-            {p.pairs?.items?.length ? (
-              <div style={{ display: 'grid', gap: 'var(--uk-space-3)', padding: 'var(--uk-space-4)', borderRadius: 'var(--uk-radius-lg)', background: 'var(--uk-color-surface)', boxShadow: 'inset 0 0 0 2px var(--uk-color-line)' }}>
-                {t('product.pairs_with') ? <h2 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-md)', fontWeight: 600, color: 'var(--uk-color-heading)' }}>{t('product.pairs_with')}</h2> : null}
-                <SellList list={p.pairs} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} />
-              </div>
-            ) : null}
-            {points.length ? (
-              <ul style={{ display: 'grid', gap: 'var(--uk-space-3)', margin: 0, padding: 0, listStyle: 'none', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-ink)' }}>
-                {points.map((pt, i) => (
-                  <li key={i} style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                    <span aria-hidden="true" style={{ display: 'inline-grid', placeItems: 'center', flex: 'none', width: 34, height: 34, borderRadius: 999, background: TINT.sun, color: 'var(--uk-color-ink)' }}>
-                      <Icon name={POINT_ICONS.includes(pt.icon as (typeof POINT_ICONS)[number]) ? (pt.icon as (typeof POINT_ICONS)[number]) : 'check'} size={17} />
-                    </span>
-                    {pt.text}
-                  </li>
-                ))}
-              </ul>
-            ) : null}
-            {item.description.length ? (
-              <div className="show-description" style={{ fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)' }}><RichText value={item.description} /></div>
-            ) : null}
-            {details.length ? (
-              <div style={{ borderTop: '2px solid var(--uk-color-line)' }}>
-                {details.map((d, i) => (
-                  <details key={i} className="uk-disclosure" open={i === 0}>
-                    <summary>
-                      {d.title}
-                      <Icon name="chevron" size={18} />
-                    </summary>
-                    <p style={{ whiteSpace: 'pre-line' }}>{d.body}</p>
-                  </details>
-                ))}
-              </div>
-            ) : null}
+          <div className={p.site?.theme_settings?.quantity_box === false ? 'show-buy show-noqty' : 'show-buy'} style={{ minWidth: 0 }}>
+            <ProductInfo product={item} primary={own} locale={p.site?.locale} pricesHidden={hidden} blocks={p.blocks} />
           </div>
         </div>
       </Container>
@@ -217,13 +128,34 @@ export default function ProductShowcase(p: Props) {
   );
 }
 
+// The buy box's blocks in this theme's look: the heading (trail, name, rating) closer together, the quick facts just
+// under it, the core blocks' own sizes giving way to the theme's (stars in the highlight color, the Pairs with card,
+// promises on sun-colored dots, rows ruled in the heading face).
 export const styles = `
 & .show-thumb[aria-current="true"] { box-shadow: inset 0 0 0 3px var(--uk-color-accent); }
 & .show-thumb:hover { box-shadow: inset 0 0 0 2px var(--uk-color-ink); }
 & .show-buy .uk-product-price { font-family: var(--uk-font-heading); font-size: var(--uk-heading-sm); }
 & .show-buy .uk-button--full { min-height: 56px; font-size: var(--uk-text-md); }
 & .show-buy .uk-disclosure > summary { font-family: var(--uk-font-heading); font-size: var(--uk-text-lg); font-weight: 500; }
-& .show-description .uk-heading { font-size: var(--uk-heading-sm); }
+& .show-buy .uk-product-rows { border-top-width: 2px; }
+& .show-buy [data-block-type="product_description"] .uk-heading { font-size: var(--uk-heading-sm); }
+& .show-buy .uk-product-info > div:not([data-block]):not(.uk-product-rows) { display: grid; gap: var(--uk-space-3); }
+& .show-buy .uk-product-info > div:not([data-block]) > [data-block]:empty, & .show-buy .uk-product-info > div:not([data-block]):not(:has(> [data-block]:not(:empty))) { display: none; }
+& .show-buy [data-block-type="product_breadcrumbs"] > div { margin-bottom: 0 !important; }
+& .show-buy [data-block-type="product_title"] > .uk-heading { margin: 0 !important; font-size: var(--uk-heading-lg); }
+& .show-buy .uk-product-info > div:has([data-block-type="product_rating"]:not(:empty)) [data-block-type="product_title"] > .uk-heading, & .show-buy .uk-product-info > div:has(+ [data-block-type="product_facts"]:not(:empty)) [data-block-type="product_title"] > .uk-heading { margin-bottom: .45em !important; }
+& .show-buy [data-block-type="product_rating"] > p { margin: 0 !important; }
+& .show-buy [data-block-type="product_rating"] .uk-stars { display: inline-flex; gap: 2px; color: var(--uk-color-highlight); }
+& .show-buy [data-block-type="product_rating"] .uk-stars svg { width: 18px; height: 18px; }
+& .show-buy [data-block-type="product_rating"] .uk-stars svg[fill="none"] { display: none; }
+& .show-buy .uk-product-info > div:not([data-block]) + [data-block-type="product_facts"] { margin-top: calc(var(--uk-space-3) - var(--uk-space-5) + 4px); }
+& .show-noqty [data-block-type="product_quantity"] { display: none !important; }
+& .show-buy [data-block-type="pairs_with"] > div { display: grid; gap: var(--uk-space-3); padding: var(--uk-space-4); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); box-shadow: inset 0 0 0 2px var(--uk-color-line); }
+& .show-buy [data-block-type="pairs_with"] h2 { margin: 0 !important; font-family: var(--uk-font-heading); font-size: var(--uk-text-md) !important; font-weight: 600 !important; }
+& .show-buy [data-block-type="promises"] ul { padding: 0 !important; background: none !important; border-radius: 0 !important; color: var(--uk-color-ink) !important; }
+& .show-buy [data-block-type="promises"] li { gap: 12px !important; }
+& .show-buy [data-block-type="promises"] li > span { place-items: center; width: 34px; height: 34px; border-radius: 999px; background: color-mix(in oklch, var(--uk-color-highlight) 30%, var(--uk-color-bg)); color: var(--uk-color-ink) !important; }
+& .show-buy [data-block-type="promises"] li svg { width: 17px; height: 17px; }
 @media (max-width: 900px) {
   & .show-gallery { position: static !important; }
   & .show-thumbs { grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: 72px; overflow-x: auto; padding-bottom: 6px !important; }

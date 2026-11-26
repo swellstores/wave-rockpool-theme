@@ -2393,18 +2393,122 @@
       ],
       "sections": {
         "showcase": {
-          "points": [
+          "_blocks": [
             {
-              "icon": "gift",
-              "text": "Gift wrap and a handwritten card for $4"
+              "id": "product_breadcrumbs",
+              "type": "product_breadcrumbs",
+              "props": {}
             },
             {
-              "icon": "truck",
-              "text": "Free US shipping over $60"
+              "id": "product_title",
+              "type": "product_title",
+              "props": {}
             },
             {
-              "icon": "return",
-              "text": "Free US returns within 30 days"
+              "id": "product_rating",
+              "type": "product_rating",
+              "props": {}
+            },
+            {
+              "id": "product_facts",
+              "type": "product_facts",
+              "props": {
+                "facts": [
+                  {
+                    "name": "Age",
+                    "icon": "sparkle"
+                  },
+                  {
+                    "name": "Pieces",
+                    "icon": "box"
+                  },
+                  {
+                    "name": "Players",
+                    "icon": "user"
+                  },
+                  {
+                    "name": "Batteries",
+                    "icon": "check"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
+            },
+            {
+              "id": "variant_picker",
+              "type": "variant_picker",
+              "props": {}
+            },
+            {
+              "id": "purchase_options",
+              "type": "purchase_options",
+              "props": {}
+            },
+            {
+              "id": "product_addons",
+              "type": "product_addons",
+              "props": {
+                "products": {
+                  "from": "cross_sells",
+                  "limit": 2
+                }
+              }
+            },
+            {
+              "id": "product_quantity",
+              "type": "product_quantity",
+              "props": {}
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "gift_line",
+              "type": "gift_line",
+              "props": {
+                "gift_note": "show"
+              }
+            },
+            {
+              "id": "pairs_with",
+              "type": "pairs_with",
+              "props": {
+                "products": {
+                  "from": "up_sells",
+                  "limit": 3
+                }
+              }
+            },
+            {
+              "id": "promises",
+              "type": "promises",
+              "props": {
+                "points": [
+                  {
+                    "icon": "check",
+                    "text": "Gift wrap and a handwritten card for $4"
+                  },
+                  {
+                    "icon": "truck",
+                    "text": "Free US shipping over $60"
+                  },
+                  {
+                    "icon": "return",
+                    "text": "Free US returns within 30 days"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "product_description",
+              "type": "product_description",
+              "props": {}
             }
           ]
         },
