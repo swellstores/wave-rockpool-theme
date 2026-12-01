@@ -1,25 +1,39 @@
 {
-  "id": "rockpool",
-  "name": "Rockpool",
-  "type": "theme",
-  "version": "1.0.8",
-  "description": "A bright, playful theme for toy shops, kids brands and gift stores",
-  "support_email": "support@swell.is",
-  "documentation_url": "https://developers.swell.is/app-guides/wave",
-  "preview_src": "assets/preview.png",
-  "preview_mobile_src": "assets/preview-mobile.png",
-  "theme": {
-    "storefront": {
-      "app": "wave"
-    },
-    "listing": {
-      "industries": ["kids"],
-      "styles": ["playful", "warm"],
-      "features": ["gift_message", "bundles", "quick_add", "filters", "journal"],
-      "catalog_sizes": ["some", "lots"],
-      "best_for": "Toy shops, baby and kids brands, and gift stores",
-      "demo_url": "https://wobbly-wren-demo--etp6uoix--preview.swell.store/__demo"
-    },
-    "apps": []
-  }
+	"id": "rockpool",
+	"name": "Rockpool",
+	"type": "theme",
+	"version": "1.0.9",
+	"description": "A bright, playful theme for toy shops, kids brands and gift stores",
+	"support_email": "support@swell.is",
+	"documentation_url": "https://developers.swell.is/app-guides/wave",
+	"preview_src": "assets/preview.png",
+	"preview_mobile_src": "assets/preview-mobile.png",
+	"theme": {
+		"storefront": {
+			"app": "wave"
+		},
+		"listing": {
+			"industries": [
+				"kids"
+			],
+			"styles": [
+				"playful",
+				"warm"
+			],
+			"features": [
+				"gift_message",
+				"bundles",
+				"quick_add",
+				"filters",
+				"journal"
+			],
+			"catalog_sizes": [
+				"some",
+				"lots"
+			],
+			"best_for": "Toy shops, baby and kids brands, and gift stores",
+			"demo_url": "https://wobbly-wren-demo--etp6uoix--preview.swell.store/__demo"
+		},
+		"apps": []
+	}
 }
