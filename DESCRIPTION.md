@@ -17,3 +17,5 @@ Rockpool is a bright, playful theme for toy shops, baby and kids brands and gift
 **Kind to every shopper.** The default colors meet WCAG AA contrast, every link, chip and button shows a focus ring, and the tilts and hops stop for shoppers who ask for reduced motion. The theme adds no script of its own, and every image has its size, so nothing jumps as the page loads.
 
 **Good to know.** Shop by age needs an Age attribute on your products, budget paths need categories such as "Under $25", and the gift wrap panel stays hidden until you create a wrap product and pick it. Age tiles read up to 48 products, so a rare age in a large catalog can be missed. The gift message box is labeled "Order note" unless you rename it in Store text. Bundles show no savings line. The menu is a two-level dropdown, ratings need a reviews app, and there is no wishlist, quick view, image zoom, color swatches, video or shoppable room photos.
+
+**Free and open source.** Rockpool costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-rockpool-theme) under the MIT license.
