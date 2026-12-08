@@ -1,0 +1,9 @@
+{
+  "name": "wave-rockpool-theme",
+  "private": true,
+  "description": "Rockpool, a free theme for Swell storefronts: bright and playful, for toy shops, kids brands and gift stores.",
+  "license": "MIT",
+  "devDependencies": {
+    "@swell/wave-theme-core": "1.3.0"
+  }
+}
