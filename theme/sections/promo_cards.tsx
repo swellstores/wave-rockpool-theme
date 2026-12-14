@@ -17,7 +17,7 @@ export const schema = {
         { id: 'link_href', type: 'url', label: 'Link' },
         { id: 'image', type: 'image', label: 'Photo' },
         { id: 'tone', type: 'select', label: 'Color', options: ['sun', 'sky', 'peach', 'mint', 'lilac', 'accent'], default: 'sun' },
-        { id: 'doodle', type: 'select', label: 'Doodle (without a photo)', options: ['stars', 'gift', 'blocks', 'heart'], default: 'stars' },
+        { id: 'doodle', type: 'select', label: 'Doodle', help: 'Shown when there is no photo.', options: ['stars', 'gift', 'blocks', 'heart'], default: 'stars' },
       ],
       default: [
         { eyebrow: 'Just landed', heading: 'New arrivals', text: 'See what\'s just arrived.', link_label: 'Shop new arrivals', link_href: '/products?sort=newest', tone: 'mint', doodle: 'blocks' },

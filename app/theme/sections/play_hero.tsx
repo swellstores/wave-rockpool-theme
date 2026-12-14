@@ -18,13 +18,13 @@ export const schema = {
     { id: 'secondary_href', type: 'url', label: 'Second button link', default: '/categories' },
     { id: 'image', type: 'image', label: 'Photo' },
     { id: 'image_shape', type: 'select', label: 'Photo shape', options: ['blob', 'arch', 'circle', 'rounded'], default: 'blob' },
-    { id: 'sticker', type: 'text', label: 'Round sticker on the photo (a few words)' },
+    { id: 'sticker', type: 'text', label: 'Round sticker on the photo', help: 'Use a few words.' },
     { id: 'art', type: 'select', label: 'Drawing when there is no photo', options: ['toys', 'none'], default: 'toys' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['split', 'centered'], default: 'split' },
     { id: 'tone', type: 'select', label: 'Background', options: ['sun', 'sky', 'mint', 'peach', 'lilac', 'sand', 'page'], default: 'sun' },
     { id: 'confetti', type: 'select', label: 'Confetti shapes', options: ['show', 'hide'], default: 'show' },
     {
-      id: 'notes', type: 'list', label: 'Little promises under the buttons (your own, such as free gift wrap)', max: 3,
+      id: 'notes', type: 'list', label: 'Little promises under the buttons', help: 'Write your own. For example, free gift wrap.', max: 3,
       item: [
         { id: 'icon', type: 'select', label: 'Icon', options: ['gift', 'truck', 'heart', 'star', 'leaf', 'shield', 'sparkle', 'return'], default: 'gift' },
         { id: 'text', type: 'text', label: 'Text' },

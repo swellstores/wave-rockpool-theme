@@ -8,7 +8,7 @@ export const schema = {
   icon: 'list',
   fields: [
     {
-      id: 'facts', type: 'list', label: 'Quick facts (product attributes, by name)', max: 4,
+      id: 'facts', type: 'list', label: 'Quick facts', help: 'Enter product attributes by name.', max: 4,
       item: [
         { id: 'name', type: 'text', label: 'Attribute name' },
         { id: 'icon', type: 'select', label: 'Icon', options: ['sparkle', 'box', 'user', 'check', 'ruler', 'leaf', 'shield', 'clock', 'heart', 'star'], default: 'check' },

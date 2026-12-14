@@ -12,7 +12,7 @@ export const schema = {
     { id: 'heading', type: 'text', label: 'Heading', default: 'Make it a gift' },
     { id: 'text', type: 'textarea', label: 'Text', default: 'Sending a present? Add the finishing touch.' },
     { id: 'cart', type: 'cart', label: 'Cart', default: 'current' },
-    { id: 'wrap', type: 'product', label: 'Gift wrap product (create it in Swell first)' },
+    { id: 'wrap', type: 'product', label: 'Gift wrap product', help: 'Create it in Swell first.' },
     { id: 'show_photo', type: 'select', label: 'Wrap photo', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Panel color', options: ['sun', 'peach', 'sky', 'mint', 'lilac', 'sand'], default: 'sun' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

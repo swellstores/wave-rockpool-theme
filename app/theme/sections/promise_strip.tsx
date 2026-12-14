@@ -10,16 +10,16 @@ export const schema = {
   label: 'Promise strip',
   fields: [
     {
-      id: 'items', type: 'list', label: 'Your promises (first)', max: 4,
+      id: 'items', type: 'list', label: 'Your promises', help: 'Shown first.', max: 4,
       item: [
         { id: 'icon', type: 'select', label: 'Icon', options: ['gift', 'truck', 'return', 'shield', 'heart', 'leaf', 'star', 'chat', 'clock', 'sparkle'], default: 'gift' },
         { id: 'title', type: 'text', label: 'Title' },
         { id: 'text', type: 'text', label: 'Text' },
-        { id: 'href', type: 'url', label: 'Link (optional)' },
+        { id: 'href', type: 'url', label: 'Link', help: 'Optional.' },
       ],
       default: [],
     },
-    { id: 'facts', type: 'select', label: 'Store facts from Swell (checkout, refunds, help, shipping)', options: ['show', 'hide'], default: 'show' },
+    { id: 'facts', type: 'select', label: 'Store facts from Swell', help: 'Covers checkout, refunds, help and shipping.', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['sky', 'sun', 'mint', 'peach', 'lilac', 'sand'], default: 'sky' },
     { id: 'edge', type: 'select', label: 'Scalloped top edge', options: ['show', 'hide'], default: 'show' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

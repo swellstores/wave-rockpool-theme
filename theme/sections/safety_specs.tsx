@@ -10,10 +10,10 @@ export const schema = {
   label: 'Safety and specs',
   fields: [
     { id: 'heading', type: 'text', label: 'Heading', default: 'Safety & specs' },
-    { id: 'intro', type: 'textarea', label: 'Your safety note (shown on every product, such as the standards you test to)' },
+    { id: 'intro', type: 'textarea', label: 'Your safety note', help: 'Shown on every product. For example, the standards you test to.' },
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
-    { id: 'leave_out', type: 'text', label: 'Attributes to leave out (comma-separated names)' },
-    { id: 'warning_names', type: 'text', label: 'Attributes shown as a safety warning (comma-separated words in their names)', default: 'warning, caution, hazard, choking' },
+    { id: 'leave_out', type: 'text', label: 'Attributes to leave out', help: 'Separate names with commas.' },
+    { id: 'warning_names', type: 'text', label: 'Attributes shown as a safety warning', help: 'Enter words found in their names, separated by commas.', default: 'warning, caution, hazard, choking' },
     { id: 'tone', type: 'select', label: 'Background', options: ['sand', 'page', 'sky', 'mint'], default: 'sand' },
   ],
 } as const;
