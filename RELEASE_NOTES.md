@@ -1,6 +1,7 @@
 Whole category descriptions, more links in the header, and returns from the order page.
 
 - **Promise strip.** Four promises stand two by two where they don't fit in one row.
+- **Safety warnings.** A warning has an outline all round.
 - **Product photos.** The ring around the chosen thumbnail is easy to see on every photo.
 - **Header links.** The header shows your menu's links whenever they fit; the search box gives way to its button.
 - **Category pages.** A category shows its whole description as you wrote it, with links, lists, images and tables.

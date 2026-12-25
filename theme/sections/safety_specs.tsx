@@ -75,7 +75,7 @@ export default function SafetySpecs(p: Props) {
             </div>
           ) : null}
           {warnings.map((a) => (
-            <div key={a.id} role="note" className="specs-warning" style={{ display: 'flex', alignItems: 'flex-start', gap: 14, padding: '16px 18px', borderRadius: 'var(--uk-radius-md)', background: TINT.sun, boxShadow: 'inset 5px 0 0 var(--uk-color-sale)', color: 'var(--uk-color-ink)' }}>
+            <div key={a.id} role="note" className="specs-warning" style={{ display: 'flex', alignItems: 'flex-start', gap: 14, padding: '16px 18px', borderRadius: 'var(--uk-radius-md)', background: TINT.sun, boxShadow: 'inset 0 0 0 2px var(--uk-color-sale)', color: 'var(--uk-color-ink)' }}>
               <span aria-hidden="true" style={{ display: 'inline-grid', placeItems: 'center', flex: 'none', width: 34, height: 34, borderRadius: 999, background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)', fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 20 }}>!</span>
               <p style={{ margin: 0, fontSize: 'var(--uk-text-md)', lineHeight: 1.5 }}>
                 <strong style={{ display: 'block', fontFamily: 'var(--uk-font-heading)', fontWeight: 600 }}>{!t('safety.warning') ? a.name : /^\s*(?:safety\s+)?warnings?\s*$/i.test(a.name) ? t('safety.warning') : `${t('safety.warning')}: ${a.name}`}</strong>
