@@ -108,12 +108,12 @@ export default function ProductShowcase(p: Props) {
                 <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-muted)' }}><Icon name="gift" size={80} /></span>
               )}
               {sold && t('product.sold_out') ? (
-                <span className="uk-badge" style={{ position: 'absolute', top: 16, left: 16, background: 'var(--uk-color-ink)', color: 'var(--uk-color-bg)', padding: '8px 12px', fontSize: 13 }}>{t('product.sold_out')}</span>
+                <span className="uk-badge" style={{ position: 'absolute', top: 16, insetInlineStart: 16, background: 'var(--uk-color-ink)', color: 'var(--uk-color-bg)', padding: '8px 12px', fontSize: 13 }}>{t('product.sold_out')}</span>
               ) : off >= 1 && t('cards.sale_percent') ? (
-                <span className="uk-badge" style={{ position: 'absolute', top: 16, left: 16, background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)', padding: '8px 12px', fontSize: 13 }}>{t('cards.sale_percent', { percent: off })}</span>
+                <span className="uk-badge" style={{ position: 'absolute', top: 16, insetInlineStart: 16, background: 'var(--uk-color-sale)', color: 'var(--uk-color-bg)', padding: '8px 12px', fontSize: 13 }}>{t('cards.sale_percent', { percent: off })}</span>
               ) : null}
               {bundle.length && t('cards.gift_set') ? (
-                <span className="uk-badge" style={{ position: 'absolute', top: 16, right: 16, background: TINT.sun, color: 'var(--uk-color-ink)', padding: '8px 12px', fontSize: 13 }}><Icon name="gift" size={15} />{t('cards.gift_set')}</span>
+                <span className="uk-badge" style={{ position: 'absolute', top: 16, insetInlineEnd: 16, background: TINT.sun, color: 'var(--uk-color-ink)', padding: '8px 12px', fontSize: 13 }}><Icon name="gift" size={15} />{t('cards.gift_set')}</span>
               ) : null}
             </div>
             {photos.length > 1 ? (
@@ -141,8 +141,8 @@ export default function ProductShowcase(p: Props) {
 // under it, the core blocks' own sizes giving way to the theme's (stars in the highlight color, the Pairs with card,
 // promises on sun-colored dots, rows ruled in the heading face).
 export const styles = `
-& .show-thumb[aria-current="true"] { box-shadow: inset 0 0 0 3px var(--uk-color-accent); }
-& .show-thumb:hover { box-shadow: inset 0 0 0 2px var(--uk-color-ink); }
+& .show-thumb:hover::after, & .show-thumb[aria-current="true"]::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 2px var(--uk-color-ink); }
+& .show-thumb[aria-current="true"]::after { box-shadow: inset 0 0 0 3px var(--uk-color-accent), inset 0 0 0 5px var(--uk-color-bg); }
 & .show-buy .uk-product-price { font-family: var(--uk-font-heading); font-size: var(--uk-heading-sm); }
 & .show-buy .uk-button--full { min-height: 56px; font-size: var(--uk-text-md); }
 & .show-buy .uk-disclosure > summary { font-family: var(--uk-font-heading); font-size: var(--uk-text-lg); font-weight: 500; }

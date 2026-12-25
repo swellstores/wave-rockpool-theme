@@ -89,12 +89,12 @@ export default function SafetySpecs(p: Props) {
                 const turn = i % CYCLE.length;
                 const crayon = CYCLE[turn];
                 return (
-                  <div key={f.id} className="specs-tile" style={{ position: 'relative', display: 'grid', alignContent: 'start', gap: 2, minHeight: 72, padding: '16px 16px 16px 70px', borderRadius: 'var(--uk-radius-md)', background: 'var(--uk-color-surface)', boxShadow: 'inset 0 0 0 2px var(--uk-color-line)' }}>
+                  <div key={f.id} className="specs-tile" style={{ position: 'relative', display: 'grid', alignContent: 'start', gap: 2, minHeight: 72, paddingBlock: 16, paddingInline: '70px 16px', borderRadius: 'var(--uk-radius-md)', background: 'var(--uk-color-surface)', boxShadow: 'inset 0 0 0 2px var(--uk-color-line)' }}>
                     <dt style={{ fontSize: 'var(--uk-text-xs)', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--uk-color-text-muted)' }}>
-                      <span aria-hidden="true" style={{ position: 'absolute', top: 16, left: 16, display: 'inline-grid', placeItems: 'center', width: 40, height: 40, borderRadius: 12, background: TINT[crayon], color: 'var(--uk-color-ink)' }}><Icon name={f.icon} size={20} /></span>
+                      <span aria-hidden="true" style={{ position: 'absolute', top: 16, insetInlineStart: 16, display: 'inline-grid', placeItems: 'center', width: 40, height: 40, borderRadius: 12, background: TINT[crayon], color: 'var(--uk-color-ink)' }}><Icon name={f.icon} size={20} /></span>
                       {f.name}
                     </dt>
-                    <dd style={{ margin: 0, fontSize: 'var(--uk-text-md)', fontWeight: 600, color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}>{f.value}</dd>
+                    <dd style={{ margin: 0, fontSize: 'var(--uk-text-md)', fontWeight: 600, color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}><bdi>{f.value}</bdi></dd>
                   </div>
                 );
               })}

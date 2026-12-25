@@ -46,9 +46,9 @@ export default function ProductFacts({ section, facts: wanted }: Props) {
         const turn = i % FACT_TINTS.length;
         const crayon = FACT_TINTS[turn];
         return (
-        <li key={f.key} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '6px 12px 6px 6px', borderRadius: 999, background: TINT[crayon], color: 'var(--uk-color-ink)', fontSize: 'var(--uk-text-sm)' }}>
+        <li key={f.key} style={{ display: 'inline-flex', alignItems: 'center', gap: 8, paddingBlock: 6, paddingInline: '6px 12px', borderRadius: 999, background: TINT[crayon], color: 'var(--uk-color-ink)', fontSize: 'var(--uk-text-sm)' }}>
           <span aria-hidden="true" style={{ display: 'inline-grid', placeItems: 'center', width: 26, height: 26, borderRadius: 999, background: 'var(--uk-color-surface)', color: 'var(--uk-color-accent)' }}><Icon name={f.icon} size={15} /></span>
-          <span><span style={{ fontWeight: 400 }}>{`${f.name}: `}</span><strong style={{ fontWeight: 700 }}>{f.value}</strong></span>
+          <span><span style={{ fontWeight: 400 }}>{`${f.name}: `}</span><strong style={{ fontWeight: 700 }}><bdi>{f.value}</bdi></strong></span>
         </li>
         );
       })}

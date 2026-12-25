@@ -36,7 +36,7 @@ export default function CollectionHero(p: Props) {
   const { t } = p;
   const c = p.collection && typeof p.collection === 'object' ? p.collection : null;
   const title = c ? c.name : p.heading;
-  const description = c && Array.isArray(c.description) ? c.description.slice(0, 6) : [];
+  const description = c && Array.isArray(c.description) ? c.description : [];
   const image = c && p.show_image !== 'hide' ? c.image : null;
   const children = c && p.show_children !== 'hide' && Array.isArray(c.children) ? c.children : [];
   const count = c && p.show_count !== 'hide' && typeof c.count === 'number' && c.count > 0 ? t('collection.count', { count: c.count }) : '';
@@ -72,14 +72,14 @@ export default function CollectionHero(p: Props) {
   );
   return (
     <section className="cat-hero" style={{ position: 'relative', overflow: 'hidden', padding: 'clamp(28px, 4vw, 56px) 0', background: tone }}>
-      <svg viewBox="0 0 40 40" width="140" height="140" aria-hidden="true" style={{ position: 'absolute', left: -50, bottom: -60, fill: 'var(--uk-color-surface)', opacity: 0.55 }}><circle cx="20" cy="20" r="20" /></svg>
-      <svg viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style={{ position: 'absolute', right: '4%', top: '14%', fill: 'var(--uk-color-highlight)' }}><path d="M20 3l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" /></svg>
+      <svg viewBox="0 0 40 40" width="140" height="140" aria-hidden="true" style={{ position: 'absolute', insetInlineStart: -50, bottom: -60, fill: 'var(--uk-color-surface)', opacity: 0.55 }}><circle cx="20" cy="20" r="20" /></svg>
+      <svg className="cat-star" viewBox="0 0 40 40" width="26" height="26" aria-hidden="true" style={{ position: 'absolute', insetInlineEnd: '4%', top: '14%', fill: 'var(--uk-color-highlight)' }}><path d="M20 3l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" /></svg>
       <Container>
         {image ? (
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))', alignItems: 'center', gap: 'clamp(24px, 5vw, 64px)' }}>
             {copy}
             <div className="cat-photo" style={{ position: 'relative', justifySelf: 'center', width: '100%', maxWidth: 460, aspectRatio: '5 / 4' }}>
-              <span aria-hidden="true" style={{ position: 'absolute', inset: '8% -3% -5% 6%', borderRadius: '58% 42% 46% 54% / 48% 56% 44% 52%', background: TINT.sun }} />
+              <span aria-hidden="true" style={{ position: 'absolute', insetBlock: '8% -5%', insetInline: '6% -3%', borderRadius: '58% 42% 46% 54% / 48% 56% 44% 52%', background: TINT.sun }} />
               <span style={{ position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: '46% 54% 42% 58% / 52% 44% 56% 48%', border: '6px solid var(--uk-color-surface)', background: 'var(--uk-color-tile)' }}>
                 <Image image={image} sizes="(max-width: 700px) 240px, (max-width: 900px) 92vw, 460px" priority />
               </span>
@@ -99,6 +99,7 @@ export const styles = `
 & .kid-pill:focus-visible { outline: 3px solid var(--uk-color-ink); outline-offset: 2px; }
 @media (max-width: 700px) {
   & .cat-photo { max-width: 240px !important; justify-self: start !important; }
+  & .cat-star { top: 14px !important; }
 }
 @media (prefers-reduced-motion: no-preference) {
   & .kid-pill { transition: transform .2s cubic-bezier(.2,.8,.2,1.4); }

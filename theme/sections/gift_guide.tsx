@@ -142,7 +142,7 @@ export default function GiftGuide(p: Props) {
     <section className="gifts" style={{ padding: 'var(--uk-section-sm) 0', ...sectionColours(p) }}>
       <Container>
         <div className="gift-panel" style={{ position: 'relative', overflow: 'hidden', display: 'grid', gridTemplateColumns: card && groups.length ? 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))' : 'minmax(0, 1fr)', alignItems: 'stretch', gap: 'clamp(28px, 4vw, 56px)', padding: 'clamp(24px, 4vw, 56px)', borderRadius: 'clamp(24px, 3vw, 40px)', background: tone }}>
-          <svg viewBox="0 0 120 120" width="160" height="160" aria-hidden="true" style={{ position: 'absolute', right: -40, top: -40, opacity: 0.5, fill: 'var(--uk-color-surface)' }}><circle cx="60" cy="60" r="60" /></svg>
+          <svg viewBox="0 0 120 120" width="160" height="160" aria-hidden="true" style={{ position: 'absolute', insetInlineEnd: -40, top: -40, opacity: 0.5, fill: 'var(--uk-color-surface)' }}><circle cx="60" cy="60" r="60" /></svg>
           {groups.length ? finder : null}
           {card}
         </div>

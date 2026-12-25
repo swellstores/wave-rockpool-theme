@@ -136,7 +136,7 @@ function Add({ p, t, mode }: { p: ProductData; t: Translate; mode: string }) {
   if (quickAddable(p) && t('product.add_to_cart')) {
     const least = p.quantity && p.quantity.min > 1 ? p.quantity.min : 1;
     return (
-      <form method="post" action="/cart/add" data-site-form="cart-add" className={round ? 'shelf-add shelf-add--round' : 'shelf-add'} style={{ position: round ? 'absolute' : undefined, right: round ? 10 : undefined, bottom: round ? 10 : undefined, zIndex: round ? 2 : undefined, display: round ? undefined : 'flex', margin: 0 }}>
+      <form method="post" action="/cart/add" data-site-form="cart-add" className={round ? 'shelf-add shelf-add--round' : 'shelf-add'} style={{ position: round ? 'absolute' : undefined, insetInlineEnd: round ? 10 : undefined, bottom: round ? 10 : undefined, zIndex: round ? 2 : undefined, display: round ? undefined : 'flex', margin: 0 }}>
         <input type="hidden" name="product_id" value={p.id} />
         <input type="hidden" name="quantity" value={String(least)} />
         {round ? (
@@ -186,7 +186,7 @@ function Card({ p, t, look, index, priority, level, sizes }: Item) {
       </div>
       <div className="shelf-body" style={{ display: 'grid', gap: 6, padding: '2px 4px 0', alignContent: 'start' }}>
         {age ? (
-          <p className="shelf-age" style={{ justifySelf: 'start', display: 'inline-flex', alignItems: 'center', gap: 6, margin: 0, padding: '3px 10px 3px 8px', borderRadius: 999, background: TINT.sky, color: 'var(--uk-color-ink)', fontSize: 'var(--uk-text-xs)', fontWeight: 600, lineHeight: 1.4 }}>
+          <p className="shelf-age" style={{ justifySelf: 'start', display: 'inline-flex', alignItems: 'center', gap: 6, margin: 0, paddingBlock: 3, paddingInline: '8px 10px', borderRadius: 999, background: TINT.sky, color: 'var(--uk-color-ink)', fontSize: 'var(--uk-text-xs)', fontWeight: 600, lineHeight: 1.4 }}>
             <Icon name="sparkle" size={14} />
             {t('cards.age') ? <span className="uk-visually-hidden">{`${t('cards.age')}: `}</span> : null}
             {age}

@@ -138,7 +138,7 @@ export default function AgeStages(p: Props) {
             return (
               <li key={b.key} style={{ minWidth: 0, scrollSnapAlign: 'start' }}>
                 <a href={b.href} className="ages-tile" style={{ position: 'relative', display: 'grid', alignContent: 'space-between', gap: 18, minHeight: 168, height: '100%', padding: '18px 18px 16px', overflow: 'hidden', borderRadius: 'var(--uk-radius-lg)', background: TINT[crayon], color: 'inherit', textDecoration: 'none' }}>
-                  <svg viewBox="0 0 40 40" width="46" height="46" aria-hidden="true" className="ages-mark" style={{ position: 'absolute', top: -6, right: -6, fill: mark.fill, opacity: 0.9 }}><path d={mark.d} /></svg>
+                  <svg viewBox="0 0 40 40" width="46" height="46" aria-hidden="true" className="ages-mark" style={{ position: 'absolute', top: -6, insetInlineEnd: -6, fill: mark.fill, opacity: 0.9 }}><path d={mark.d} /></svg>
                   {level === 2 ? <h2 style={{ margin: 0, fontSize: 'inherit', fontWeight: 'inherit' }}>{label}</h2> : <h3 style={{ margin: 0, fontSize: 'inherit', fontWeight: 'inherit' }}>{label}</h3>}
                   <span style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', gap: 8 }}>
                     <span style={{ display: 'grid', gap: 2 }}>

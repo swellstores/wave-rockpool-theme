@@ -98,10 +98,10 @@ function ToyArt() {
 function Confetti() {
   return (
     <span aria-hidden="true" className="hero-confetti" style={{ position: 'absolute', inset: 0, overflow: 'hidden', pointerEvents: 'none' }}>
-      <svg viewBox="0 0 40 40" width="34" height="34" className="hero-bob" style={{ position: 'absolute', top: '12%', left: '3%', fill: 'var(--uk-color-accent)', opacity: 0.85 }}><circle cx="20" cy="20" r="14" /></svg>
-      <svg viewBox="0 0 80 24" width="74" height="22" className="hero-bob hero-bob--slow" style={{ position: 'absolute', bottom: '14%', left: '42%', fill: 'none', stroke: 'var(--uk-color-sale)', strokeWidth: 5, strokeLinecap: 'round' }}><path d="M4 16c8-12 16-12 24 0s16 12 24 0 16-12 24 0" /></svg>
-      <svg viewBox="0 0 40 40" width="28" height="28" className="hero-bob hero-bob--slow" style={{ position: 'absolute', top: '8%', right: '6%', fill: 'var(--uk-color-success)' }}><rect x="7" y="7" width="26" height="26" rx="7" transform="rotate(18 20 20)" /></svg>
-      <svg viewBox="0 0 40 40" width="24" height="24" className="hero-bob" style={{ position: 'absolute', bottom: '10%', right: '3%', fill: 'var(--uk-color-highlight)' }}><path d="M20 3l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" /></svg>
+      <svg viewBox="0 0 40 40" width="34" height="34" className="hero-bob" style={{ position: 'absolute', top: '12%', insetInlineStart: '3%', fill: 'var(--uk-color-accent)', opacity: 0.85 }}><circle cx="20" cy="20" r="14" /></svg>
+      <svg viewBox="0 0 80 24" width="74" height="22" className="hero-bob hero-bob--slow" style={{ position: 'absolute', bottom: '14%', insetInlineStart: '42%', fill: 'none', stroke: 'var(--uk-color-sale)', strokeWidth: 5, strokeLinecap: 'round' }}><path d="M4 16c8-12 16-12 24 0s16 12 24 0 16-12 24 0" /></svg>
+      <svg viewBox="0 0 40 40" width="28" height="28" className="hero-bob hero-bob--slow" style={{ position: 'absolute', top: '8%', insetInlineEnd: '6%', fill: 'var(--uk-color-success)' }}><rect x="7" y="7" width="26" height="26" rx="7" transform="rotate(18 20 20)" /></svg>
+      <svg viewBox="0 0 40 40" width="24" height="24" className="hero-bob" style={{ position: 'absolute', bottom: '10%', insetInlineEnd: '3%', fill: 'var(--uk-color-highlight)' }}><path d="M20 3l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" /></svg>
     </span>
   );
 }
@@ -118,9 +118,9 @@ export default function PlayHero(p: Props) {
   const notes = (Array.isArray(p.notes) ? p.notes : []).filter((n) => n && n.text).slice(0, 3);
   const showArt = !image && p.art !== 'none';
   const words = (
-    <div className="hero-words" style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centered ? 'center' : 'start', textAlign: centered ? 'center' : 'left', maxWidth: centered ? 760 : 620, margin: centered ? '0 auto' : undefined, position: 'relative', zIndex: 1 }}>
+    <div className="hero-words" style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centered ? 'center' : 'start', textAlign: centered ? 'center' : 'start', maxWidth: centered ? 760 : 620, margin: centered ? '0 auto' : undefined, position: 'relative', zIndex: 1 }}>
       {p.eyebrow ? (
-        <p style={{ display: 'inline-flex', alignItems: 'center', gap: 8, margin: 0, padding: '7px 14px 7px 10px', borderRadius: 999, background: 'var(--uk-color-surface)', color: 'var(--uk-color-ink)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-sm)', fontWeight: 500, boxShadow: '0 2px 0 color-mix(in oklch, var(--uk-color-ink) 10%, transparent)' }}>
+        <p style={{ display: 'inline-flex', alignItems: 'center', gap: 8, margin: 0, paddingBlock: 7, paddingInline: '10px 14px', borderRadius: 999, background: 'var(--uk-color-surface)', color: 'var(--uk-color-ink)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-sm)', fontWeight: 500, boxShadow: '0 2px 0 color-mix(in oklch, var(--uk-color-ink) 10%, transparent)' }}>
           <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="sparkle" size={16} /></span>
           {p.eyebrow}
         </p>
@@ -155,7 +155,7 @@ export default function PlayHero(p: Props) {
     <div className="hero-visual" style={{ position: 'relative', justifySelf: 'center', width: '100%', maxWidth: centered ? 560 : 540, aspectRatio: image ? '1 / 1' : '10 / 9', zIndex: 1 }}>
       {image ? (
         <>
-          <span aria-hidden="true" style={{ position: 'absolute', inset: '6% -4% -4% 8%', borderRadius: shape, background: partner }} />
+          <span aria-hidden="true" style={{ position: 'absolute', insetBlock: '6% -4%', insetInline: '8% -4%', borderRadius: shape, background: partner }} />
           <span className="hero-photo" style={{ position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: shape, border: '8px solid var(--uk-color-surface)', background: 'var(--uk-color-tile)', boxShadow: '0 22px 44px color-mix(in oklch, var(--uk-color-ink) 14%, transparent)' }}>
             <Image image={image} sizes="(max-width: 900px) 92vw, 540px" priority />
           </span>
@@ -167,7 +167,7 @@ export default function PlayHero(p: Props) {
         </span>
       )}
       {p.sticker ? (
-        <span className="hero-sticker" style={{ position: 'absolute', top: '2%', right: '2%', zIndex: 2, display: 'grid', placeItems: 'center', width: 'clamp(92px, 11vw, 124px)', aspectRatio: '1 / 1', padding: 12, borderRadius: '50%', background: 'var(--uk-color-accent)', color: 'var(--uk-color-on-accent)', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(15px, 1.5vw, 19px)', fontWeight: 600, lineHeight: 1.1, textAlign: 'center', transform: 'rotate(10deg)', boxShadow: '0 8px 20px color-mix(in oklch, var(--uk-color-ink) 20%, transparent)' }}>
+        <span className="hero-sticker" style={{ position: 'absolute', top: '2%', insetInlineEnd: '2%', zIndex: 2, display: 'grid', placeItems: 'center', width: 'clamp(92px, 11vw, 124px)', aspectRatio: '1 / 1', padding: 12, borderRadius: '50%', background: 'var(--uk-color-accent)', color: 'var(--uk-color-on-accent)', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(15px, 1.5vw, 19px)', fontWeight: 600, lineHeight: 1.1, textAlign: 'center', transform: 'rotate(calc(10deg * var(--uk-dir, 1)))', boxShadow: '0 8px 20px color-mix(in oklch, var(--uk-color-ink) 20%, transparent)' }}>
           {p.sticker}
         </span>
       ) : null}
@@ -194,7 +194,7 @@ export const styles = `
 & .hero-cta { box-shadow: 0 3px 0 color-mix(in oklch, var(--uk-color-ink) 18%, transparent); }
 & .hero-cta:active { transform: translateY(2px); box-shadow: none; }
 @keyframes bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
-@keyframes wobble { 0%, 100% { transform: rotate(10deg); } 50% { transform: rotate(4deg) scale(1.04); } }
+@keyframes wobble { 0%, 100% { transform: rotate(calc(10deg * var(--uk-dir, 1))); } 50% { transform: rotate(calc(4deg * var(--uk-dir, 1))) scale(1.04); } }
 @media (prefers-reduced-motion: no-preference) {
   & .hero-bob { animation: bob 6s ease-in-out infinite; }
   & .hero-bob--slow { animation-duration: 9s; animation-delay: -2s; }

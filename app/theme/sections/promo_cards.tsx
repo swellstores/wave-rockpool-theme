@@ -143,6 +143,6 @@ export const styles = `
   & .promo-art { transition: transform .45s cubic-bezier(.2,.8,.2,1.3); }
   & a.promo-card:hover .promo-art { transform: rotate(-6deg) scale(1.06); }
   & .promo-cta { transition: transform .2s cubic-bezier(.2,.8,.2,1.4); }
-  & a.promo-card:hover .promo-cta { transform: translateX(4px); }
+  & a.promo-card:hover .promo-cta { transform: translateX(calc(4px * var(--uk-dir, 1))); }
 }
 `;

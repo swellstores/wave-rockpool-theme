@@ -124,7 +124,7 @@ export const styles = `
 & .bubble:focus-visible .bubble-disc { outline: 3px solid var(--uk-color-ink); outline-offset: 4px; }
 @media (prefers-reduced-motion: no-preference) {
   & .bubble-disc { transition: rotate .35s cubic-bezier(.2,.8,.2,1.3), transform .35s cubic-bezier(.2,.8,.2,1.3); }
-  & .bubble:hover .bubble-disc, & .bubble:focus-visible .bubble-disc { rotate: 0deg; transform: translateY(-6px) scale(1.04); }
+  & .bubble:hover .bubble-disc, & .bubble:focus-visible .bubble-disc { rotate: 0deg !important; transform: translateY(-6px) scale(1.04); }
 }
 @media (max-width: 700px) {
   & .bubble-list--row { grid-template-columns: none !important; grid-auto-flow: column; grid-auto-columns: 38%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 14px !important; }
