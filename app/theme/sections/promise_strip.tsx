@@ -70,7 +70,7 @@ export default function PromiseStrip(p: Props) {
   // the scallops take the band's color: the merchant's background when set, else the tint
   const band = sectionColours(p)?.background ?? tone;
   return (
-    <section className={p.edge === 'hide' ? 'promises' : 'promises promises--edge'} style={{ position: 'relative', padding: 'clamp(36px, 5vw, 56px) 0', background: tone, '--promise-tone': band, ...sectionColours(p) } as Record<string, string>}>
+    <section className={p.edge === 'hide' ? 'promises' : 'promises promises--edge'} style={{ position: 'relative', overflowWrap: 'anywhere', padding: 'clamp(36px, 5vw, 56px) 0', background: tone, '--promise-tone': band, ...sectionColours(p) } as Record<string, string>}>
       <Container>
         <ul style={{ display: 'grid', gridTemplateColumns: cards.length > 3 ? 'repeat(auto-fit, minmax(min(100%, max(220px, min(50% - 7px, (922px - 100%) * 999))), 1fr))' : 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))', gap: 14, margin: 0, padding: 0, listStyle: 'none' }}>
           {cards.map((c) => {

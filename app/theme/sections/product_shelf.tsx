@@ -354,7 +354,7 @@ export default function ProductShelf(p: Props) {
   );
   const tone = p.tone && p.tone !== 'page' && Object.hasOwn(TINT, p.tone) ? TINT[p.tone] : undefined;
   return (
-    <section id={main ? anchor : undefined} className="shelf" style={{ padding: `${head || search ? 'var(--uk-section-sm)' : 'var(--uk-space-5)'} 0 var(--uk-section-sm)`, background: tone, ...sectionColours(p) }}>
+    <section id={main ? anchor : undefined} className="shelf" style={{ overflowWrap: 'anywhere', padding: `${head || search ? 'var(--uk-section-sm)' : 'var(--uk-space-5)'} 0 var(--uk-section-sm)`, background: tone, ...sectionColours(p) }}>
       <Container>
         {search ? (
           <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-3)', marginBottom: 'var(--uk-space-6)' }}>

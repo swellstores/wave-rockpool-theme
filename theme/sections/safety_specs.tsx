@@ -60,7 +60,7 @@ export default function SafetySpecs(p: Props) {
   if (!warnings.length && !facts.length && !p.intro) return null;
   const tone = p.tone && p.tone !== 'page' && Object.hasOwn(TINT, p.tone) ? TINT[p.tone] : undefined;
   return (
-    <section className="specs" style={{ padding: 'var(--uk-section-sm) 0', background: tone }}>
+    <section className="specs" style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', background: tone }}>
       <Container>
         <div style={{ display: 'grid', gap: 'var(--uk-space-5)' }}>
           {p.heading || p.intro ? (

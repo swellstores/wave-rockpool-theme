@@ -66,9 +66,11 @@ export default function CategoryBubbles(p: Props) {
   const heading = own ? p.heading || site?.page.title || '' : p.heading;
   const level = heading ? 3 : 2;
   const tone = p.tone && p.tone !== 'page' && Object.hasOwn(TINT, p.tone) ? TINT[p.tone] : undefined;
+  // a bubble never takes the band's own tint, where it would vanish
+  const crayons = CYCLE.filter((x) => x !== p.tone);
   const items = tiles.map((c, i) => {
-    const turn = i % CYCLE.length;
-    const crayon = CYCLE[turn];
+    const turn = i % crayons.length;
+    const crayon = crayons[turn];
     const lean = i % TILTS.length;
     const initial = [...c.name.trim()][0] ?? '';
     const name = <span className="bubble-name" style={{ display: 'block', fontFamily: 'var(--uk-font-heading)', fontSize: small ? 'var(--uk-text-sm)' : 'var(--uk-text-md)', fontWeight: 500, lineHeight: 1.25, color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}>{c.name}</span>;
@@ -90,7 +92,7 @@ export default function CategoryBubbles(p: Props) {
     );
   });
   return (
-    <section className="bubbles" style={{ padding: own ? 'var(--uk-space-7) 0 var(--uk-section-sm)' : 'var(--uk-section-sm) 0', background: tone, ...sectionColours(p) }}>
+    <section className="bubbles" style={{ overflowWrap: 'anywhere', padding: own ? 'var(--uk-space-7) 0 var(--uk-section-sm)' : 'var(--uk-section-sm) 0', background: tone, ...sectionColours(p) }}>
       <Container>
         {own && !heading ? <h1 className="uk-visually-hidden">{site?.page.title}</h1> : null}
         {p.eyebrow || heading || p.link_label ? (

@@ -118,7 +118,7 @@ export default function PlayHero(p: Props) {
   const notes = (Array.isArray(p.notes) ? p.notes : []).filter((n) => n && n.text).slice(0, 3);
   const showArt = !image && p.art !== 'none';
   const words = (
-    <div className="hero-words" style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centered ? 'center' : 'start', textAlign: centered ? 'center' : 'start', maxWidth: centered ? 760 : 620, margin: centered ? '0 auto' : undefined, position: 'relative', zIndex: 1 }}>
+    <div className="hero-words" style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-5)', justifyItems: centered ? 'center' : 'start', textAlign: centered ? 'center' : 'start', maxWidth: centered ? 760 : 620, margin: centered ? '0 auto' : undefined, position: 'relative', zIndex: 1 }}>
       {p.eyebrow ? (
         <p style={{ display: 'inline-flex', alignItems: 'center', gap: 8, margin: 0, paddingBlock: 7, paddingInline: '10px 14px', borderRadius: 999, background: 'var(--uk-color-surface)', color: 'var(--uk-color-ink)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-sm)', fontWeight: 500, boxShadow: '0 2px 0 color-mix(in oklch, var(--uk-color-ink) 10%, transparent)' }}>
           <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="sparkle" size={16} /></span>
@@ -126,9 +126,9 @@ export default function PlayHero(p: Props) {
         </p>
       ) : null}
       {p.heading ? (level1 ? (
-        <h1 className="hero-title" style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(40px, 6.2vw, 76px)', fontWeight: 600, lineHeight: 1.02, letterSpacing: '-.015em', color: 'var(--uk-color-heading)', textWrap: 'balance' }}>{p.heading}</h1>
+        <h1 className="hero-title" style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(40px, 6.2vw, 76px)', fontWeight: 600, lineHeight: 1.02, letterSpacing: '-.015em', color: 'var(--uk-color-heading)', textWrap: 'balance', overflowWrap: 'anywhere' }}>{p.heading}</h1>
       ) : (
-        <h2 className="hero-title" style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(40px, 6.2vw, 76px)', fontWeight: 600, lineHeight: 1.02, letterSpacing: '-.015em', color: 'var(--uk-color-heading)', textWrap: 'balance' }}>{p.heading}</h2>
+        <h2 className="hero-title" style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(40px, 6.2vw, 76px)', fontWeight: 600, lineHeight: 1.02, letterSpacing: '-.015em', color: 'var(--uk-color-heading)', textWrap: 'balance', overflowWrap: 'anywhere' }}>{p.heading}</h2>
       )) : null}
       {p.text ? <p style={{ margin: 0, maxWidth: 34 * 16, fontSize: 'clamp(17px, 1.6vw, 20px)', lineHeight: 1.55, color: 'var(--uk-color-text-muted)' }}>{p.text}</p> : null}
       {p.primary_label || p.secondary_label ? (
@@ -167,14 +167,14 @@ export default function PlayHero(p: Props) {
         </span>
       )}
       {p.sticker ? (
-        <span className="hero-sticker" style={{ position: 'absolute', top: '2%', insetInlineEnd: '2%', zIndex: 2, display: 'grid', placeItems: 'center', width: 'clamp(92px, 11vw, 124px)', aspectRatio: '1 / 1', padding: 12, borderRadius: '50%', background: 'var(--uk-color-accent)', color: 'var(--uk-color-on-accent)', fontFamily: 'var(--uk-font-heading)', fontSize: 'clamp(15px, 1.5vw, 19px)', fontWeight: 600, lineHeight: 1.1, textAlign: 'center', transform: 'rotate(calc(10deg * var(--uk-dir, 1)))', boxShadow: '0 8px 20px color-mix(in oklch, var(--uk-color-ink) 20%, transparent)' }}>
+        <span className="hero-sticker" style={{ position: 'absolute', top: '2%', insetInlineEnd: '2%', zIndex: 2, display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', alignItems: 'center', width: 'clamp(92px, 11vw, 124px)', height: 'clamp(92px, 11vw, 124px)', padding: 12, overflow: 'hidden', borderRadius: '50%', background: 'var(--uk-color-accent)', color: 'var(--uk-color-on-accent)', fontFamily: 'var(--uk-font-heading)', fontSize: p.sticker.split(/\s+/).some((w) => w.length > 9) ? 'clamp(11px, 1.1vw, 14px)' : 'clamp(15px, 1.5vw, 19px)', fontWeight: 600, lineHeight: 1.1, textAlign: 'center', transform: 'rotate(calc(10deg * var(--uk-dir, 1)))', boxShadow: '0 8px 20px color-mix(in oklch, var(--uk-color-ink) 20%, transparent)' }}>
           {p.sticker}
         </span>
       ) : null}
     </div>
   ) : null;
   return (
-    <section className="hero" style={{ position: 'relative', overflow: 'hidden', padding: 'clamp(40px, 7vw, 96px) 0 clamp(48px, 8vw, 112px)', background: band, ...sectionColours(p) }}>
+    <section className="hero" style={{ overflowWrap: 'anywhere', position: 'relative', overflow: 'hidden', padding: 'clamp(40px, 7vw, 96px) 0 clamp(48px, 8vw, 112px)', background: band, ...sectionColours(p) }}>
       {p.confetti !== 'hide' ? <Confetti /> : null}
       <Container>
         {centered ? (
@@ -191,6 +191,7 @@ export default function PlayHero(p: Props) {
 }
 
 export const styles = `
+& .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
 & .hero-cta { box-shadow: 0 3px 0 color-mix(in oklch, var(--uk-color-ink) 18%, transparent); }
 & .hero-cta:active { transform: translateY(2px); box-shadow: none; }
 @keyframes bob { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(6deg); } }
@@ -205,10 +206,10 @@ export const styles = `
 @media (max-width: 900px) {
   & .hero-words { justify-items: start; }
   & .hero-visual { max-width: 420px !important; }
+  & .hero-confetti svg:nth-child(1), & .hero-confetti svg:nth-child(2) { display: none; }
 }
 @media (max-width: 560px) {
   & .hero-cta { flex: 1 1 100%; }
   & .hero-confetti svg { width: 22px; height: 22px; }
-  & .hero-confetti svg:nth-child(1), & .hero-confetti svg:nth-child(2) { display: none; }
 }
 `;

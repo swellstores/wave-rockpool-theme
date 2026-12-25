@@ -85,7 +85,7 @@ export default function PromoCards(p: Props) {
   const cards = (Array.isArray(p.cards) ? p.cards : []).filter((c) => c && (c.heading || c.text || c.image)).slice(0, 3);
   if (!cards.length) return null;
   return (
-    <section className="promos" style={{ padding: 'var(--uk-section-sm) 0', ...sectionColours(p) }}>
+    <section className="promos" style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', ...sectionColours(p) }}>
       <Container>
         <ul style={{ display: 'grid', gridTemplateColumns: `repeat(auto-fit, minmax(min(100%, ${cards.length === 3 ? 300 : 380}px), 1fr))`, gap: 20, margin: 0, padding: 0, listStyle: 'none' }}>
           {cards.map((c, i) => {
@@ -106,7 +106,7 @@ export default function PromoCards(p: Props) {
                     </span>
                   ) : null}
                 </span>
-                <span className="promo-art" aria-hidden="true" style={{ position: 'relative', flex: 'none', width: 'clamp(104px, 12vw, 170px)', aspectRatio: '1 / 1', alignSelf: 'center' }}>
+                <span className="promo-art" aria-hidden="true" style={{ position: 'relative', flex: 'none', width: cards.length === 3 ? 'clamp(88px, 8.5vw, 116px)' : 'clamp(104px, 12vw, 170px)', aspectRatio: '1 / 1', alignSelf: 'center' }}>
                   {c.image?.url ? (
                     <span style={{ position: 'absolute', inset: 0, overflow: 'hidden', borderRadius: '50%', border: '6px solid var(--uk-color-surface)' }}><Image image={c.image} alt="" sizes="180px" /></span>
                   ) : (

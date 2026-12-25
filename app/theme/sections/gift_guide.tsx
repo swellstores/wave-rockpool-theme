@@ -88,9 +88,9 @@ export default function GiftGuide(p: Props) {
   const tone = p.tone && Object.hasOwn(TINT, p.tone) ? TINT[p.tone] : TINT.peach;
   const level = p.heading ? 3 : 2;
   const finder = (
-    <div style={{ display: 'grid', gap: 'var(--uk-space-6)', alignContent: 'start', minWidth: 0 }}>
+    <div style={{ position: 'relative', display: 'grid', gap: 'var(--uk-space-6)', alignContent: 'start', minWidth: 0 }}>
       {p.eyebrow || p.heading || p.text ? (
-        <div style={{ maxWidth: 560 }}>
+        <div style={{ maxWidth: 560, minWidth: 0 }}>
           {p.eyebrow ? <Eyebrow>{p.eyebrow}</Eyebrow> : null}
           {p.heading ? <Heading level={2} size="lg">{p.heading}</Heading> : null}
           {p.text ? <p style={{ margin: 'var(--uk-space-2) 0 0', fontSize: 'var(--uk-text-lg)', color: 'var(--uk-color-text-muted)' }}>{p.text}</p> : null}
@@ -139,7 +139,7 @@ export default function GiftGuide(p: Props) {
     </a>
   ) : null;
   return (
-    <section className="gifts" style={{ padding: 'var(--uk-section-sm) 0', ...sectionColours(p) }}>
+    <section className="gifts" style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', ...sectionColours(p) }}>
       <Container>
         <div className="gift-panel" style={{ position: 'relative', overflow: 'hidden', display: 'grid', gridTemplateColumns: card && groups.length ? 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))' : 'minmax(0, 1fr)', alignItems: 'stretch', gap: 'clamp(28px, 4vw, 56px)', padding: 'clamp(24px, 4vw, 56px)', borderRadius: 'clamp(24px, 3vw, 40px)', background: tone }}>
           <svg viewBox="0 0 120 120" width="160" height="160" aria-hidden="true" style={{ position: 'absolute', insetInlineEnd: -40, top: -40, opacity: 0.5, fill: 'var(--uk-color-surface)' }}><circle cx="60" cy="60" r="60" /></svg>

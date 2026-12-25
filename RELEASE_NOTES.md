@@ -10,3 +10,9 @@ Whole category descriptions, more links in the header, and returns from the orde
 - **Your store's language.** "All products" and the Price and Availability filters are words in Store text now, so you can change and translate them.
 - **Returns.** While your store takes returns, a customer's order links to your return page. You can change or remove the link's words in Store text.
 - **Cart and account.** When a change doesn't go through, shoppers are asked to try again.
+- **Hero.** The photo fills its shape, and confetti no longer covers the heading on a tablet.
+- **Category bubbles.** They always stand out from the band behind them.
+- **Promo cards.** Three cards keep their buttons on one line, and long words wrap.
+- **Products you no longer sell.** A section that shows one product keeps its layout when that product is gone.
+- **Slideshows, videos and text.** A slideshow with the Banner height grows on a phone, so its words and buttons are never cut off. Line breaks you type in an intro, an FAQ answer, the footer or the newsletter show on your store. Upright videos sit side by side in one row.
+- **Orders and subscriptions.** An order shows what gift cards and account credit paid and what was refunded, and a free trial shows in the cart and on orders.
