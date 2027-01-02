@@ -5,7 +5,8 @@ import type { SiteInfo, Translate } from 'ui-kit';
 // gift wrap, a safety pledge: only they can say so), then the store's facts from Swell, each only when Swell holds it:
 // its payment methods (checkout: their brands' logos, ui-kit PaymentIcons, never their names; no card when none has a
 // logo), its refund policy (a link to it), how to reach it (support email or phone) and where it ships (its shipping
-// countries). At most four cards. A scalloped top edge joins it to the page above.
+// countries). While the site has nothing to sell (site.shop false), only the merchant's own. At most four cards. A
+// scalloped top edge joins it to the page above.
 export const schema = {
   label: 'Promise strip',
   fields: [
@@ -53,7 +54,7 @@ export default function PromiseStrip(p: Props) {
     key: `own-${i}`, icon: ICONS.includes(x.icon as IconName) ? (x.icon as IconName) : 'gift', title: x.title!, text: x.text ?? '', href: safeUrl(x.href),
   }));
   const facts: Promise[] = [];
-  if (p.facts !== 'hide' && store && !store.missing) {
+  if (site?.shop !== false && p.facts !== 'hide' && store && !store.missing) {
     if (paymentMarks(store.payment_methods).length && t('promise.checkout')) facts.push({ key: 'pay', icon: 'shield', title: t('promise.checkout'), text: '', pay: true });
     const refund = (Array.isArray(store.policies) ? store.policies : []).find((x) => x.id === 'refund');
     if (refund && t('promise.returns')) facts.push({ key: 'refund', icon: 'return', title: t('promise.returns'), text: t('promise.returns_text'), href: safeUrl(refund.url) });
